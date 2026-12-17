@@ -55,6 +55,9 @@ export function SiteFooter() {
           <Link href="/bang-gia" className="hover:text-apple-text">
             Bảng giá
           </Link>
+          <Link href="/chinh-sach-bao-mat" className="hover:text-apple-text">
+            Chính sách quyền riêng tư
+          </Link>
           <a href="mailto:hello@visiondsoft.com" className="hover:text-apple-text">
             hello@visiondsoft.com
           </a>
