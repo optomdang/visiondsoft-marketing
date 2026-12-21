@@ -5,22 +5,28 @@ import { ClickableLandingImage } from "@/components/clickable-landing-image";
 import { LandingFeatureSlider } from "@/components/landing-feature-slider";
 import { TrialSignupForm } from "@/components/trial-signup-form";
 import { ZaloMessageButton } from "@/components/zalo-message-button";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { ZALO_MESSAGES } from "@/content/contact";
 import {
   LANDING_HERO,
   LANDING_KSCT,
   LANDING_SPLIT,
 } from "@/content/landing";
+import { pageMetadata } from "@/lib/seo";
+import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site";
+import { softwareApplicationJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
-  title: "VisionD Soft — Phần mềm quản lý cửa hàng kính & phòng khám mắt",
-  description:
-    "Vận hành toàn bộ phòng khám trên một màn hình: hồ sơ bệnh nhân, đặt lịch, kho, tài chính và kiểm soát tiến triển cận thị.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   return (
     <div className="overflow-x-hidden bg-white">
+      <JsonLd data={softwareApplicationJsonLd()} />
       {/* Hero — dashboard */}
       <section className="bg-apple-muted pt-6 pb-0 text-center sm:pt-8">
         <div className="px-4">
@@ -121,7 +127,11 @@ export default function HomePage() {
             <Link href="/bang-gia" className="text-apple-link hover:underline">
               bảng giá công khai
             </Link>{" "}
-            trước khi đăng ký.
+            trước khi đăng ký, hoặc đọc{" "}
+            <Link href="/chinh-sach-bao-mat" className="text-apple-link hover:underline">
+              chính sách quyền riêng tư
+            </Link>
+            .
           </p>
         </div>
       </section>

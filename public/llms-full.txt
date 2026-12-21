@@ -1,0 +1,301 @@
+# VisionD Soft — nội dung đầy đủ
+
+> Hệ thống quản lý phòng khám và cửa hàng kính mắt: khách hàng, đặt lịch, bán hàng, kho và kiểm soát cận thị (KSCT). Giá công khai, kích hoạt tự động.
+
+Nguồn: các trang công khai của https://www.visiondsoft.com. Chỉ gồm chữ đang có trên site.
+
+## Điều hướng và liên hệ
+
+- Trang chủ: https://www.visiondsoft.com/
+- Sản phẩm: https://www.visiondsoft.com/#san-pham
+- Báo giá / Bảng giá: https://www.visiondsoft.com/bang-gia
+- Chính sách quyền riêng tư: https://www.visiondsoft.com/chinh-sach-bao-mat
+- D-VisUp: https://nhuocthi.vn
+- Email: hello@visiondsoft.com
+- Điện thoại / Zalo: 0339759992 — https://zalo.me/0339759992
+- Facebook: https://www.facebook.com/visiondsoft
+- Cộng đồng: https://www.facebook.com/groups/2079491886255838
+- Bản quyền © 2026 VisionD Soft. Bảo lưu mọi quyền.
+
+---
+
+# VisionD
+
+URL: https://www.visiondsoft.com/
+
+Số hoá dữ liệu - Vận hành chuyên nghiệp - Đột phá doanh thu
+
+Đăng ký ngay
+
+Ảnh: Dashboard VisionD Soft — tổng quan phòng khám
+
+## Nhãn khoa chuyên sâu
+
+### Kiểm soát tiến triển cận thị.
+
+Cá nhân hoá dữ liệu bệnh nhân, cập nhật nghiên cứu khoa học mới nhất hằng năm...
+
+Ảnh: Biểu đồ tiến triển cận thị trên VisionD Soft
+
+### Quản lý bệnh nhân
+
+Số hóa toàn bộ bệnh án điện tử.
+
+Ảnh: Danh sách khách hàng trên VisionD Soft
+
+### Phân tích dữ liệu
+
+Phân tích sâu hiệu quả thực tế các phương pháp KSCT.
+
+Ảnh: Phân tích hiệu quả kiểm soát cận thị trên VisionD Soft
+
+### Đặt lịch & Hẹn khám
+
+Tự động nhắc lịch qua Email hoặc Zalo.
+
+Ảnh: Quản lý đặt lịch trên VisionD Soft
+
+## Vô vàn tính năng đặc thù, độc quyền
+
+Các tính năng đặc thù quản lý phòng khám mà các phần mềm khác không có, dữ liệu các nghiên cứu khoa học cập nhật thường xuyên vào các tính năng phân tích dữ liệu/cảnh báo, các công cụ miễn phí cực mạnh.
+
+### 01 / Kho Hàng — Tạo ma trận tròng kính.
+
+Nhập hàng nghìn sản phẩm trong 1 phút.
+
+Ảnh: Ma trận biến thể tròng kính trên VisionD Soft
+
+### 02 / Tài Chính — Sổ quỹ & Báo cáo tài chính
+
+Xuất hóa đơn và báo cáo thuế không cần kế toán.
+
+Ảnh: Báo cáo tài chính trên VisionD Soft
+
+### 03 / Nhân sự — Phân quyền chặt chẽ.
+
+Phân quyền đúng công việc và phạm vi cho phép.
+
+Ảnh: Phân quyền theo công việc trên VisionD Soft
+
+### 04 / Công cụ miễn phí — Đo thông số gọng & KCĐT AI
+
+Xác định chính xác thông số gọng tới 0.01mm.
+
+Ảnh: Công cụ đo KCĐT AI trên VisionD Soft
+
+### 05 / Công cụ miễn phí — Xây dựng phác đồ KSCT
+
+Tiên lượng nguy cơ tiến triển cận thị cá nhân hoá.
+
+Ảnh: Tiên lượng và phác đồ KSCT trên VisionD Soft
+
+### 06 / Giao diện — Giao diện phiếu khám, hoá đơn...
+
+Giao diện phiếu khám, hoá đơn, báo cáo thân thiện, hiện đại.
+
+Ảnh: Giao diện phiếu khám và hoá đơn trên VisionD Soft
+
+### 07 / Dashboard — Báo cáo chuyên sâu
+
+Nhiều báo cáo chuyên sâu về tài chính, chuyên môn, kho hàng.
+
+Ảnh: Dashboard báo cáo chuyên sâu trên VisionD Soft
+
+### 08 / Cá nhân — Quản lý lịch làm việc
+
+Theo dõi lịch làm việc trực quan.
+
+Ảnh: Quản lý lịch làm việc trên VisionD Soft
+
+## Thử nghiệm VisionD.
+
+Biểu mẫu: Tên phòng khám / Trung tâm kính; Họ và tên; Số điện thoại.
+
+Gửi yêu cầu thiết lập hệ thống
+
+Hoặc xem [bảng giá công khai](https://www.visiondsoft.com/bang-gia) trước khi đăng ký, hoặc đọc [chính sách quyền riêng tư](https://www.visiondsoft.com/chinh-sach-bao-mat).
+
+---
+
+# Bảng báo giá VisionD Soft
+
+URL: https://www.visiondsoft.com/bang-gia
+
+Hệ thống tích hợp công nghệ AI, khuyến nghị chuyên gia, dữ liệu nghiên cứu khoa học cập nhật mới nhất. Gói **Ultra** được khuyên dùng cho phòng khám chuyên sâu.
+
+## Free (Miễn phí)
+
+20 tính năng
+
+0đ/ngày Miễn phí
+
+- Người dùng: 1
+- Phiếu khám/ngày: 3
+- Hóa đơn/ngày: 3
+- Bắt đầu miễn phí
+
+## Pro
+
+24 tính năng
+
+~8.082đ/ngày (~245.833đ/tháng)
+
+- Người dùng: 2
+- Phiếu khám/ngày: 30
+- Hóa đơn/ngày: 30
+- Chọn Pro
+
+## Pro+
+
+28 tính năng
+
+~13.562đ/ngày (~412.500đ/tháng)
+
+- Người dùng: 3
+- Phiếu khám/ngày: 50
+- Hóa đơn/ngày: 50
+- Chọn Pro+
+
+## Ultra (Khuyên dùng)
+
+37 tính năng
+
+~24.521đ/ngày (~745.833đ/tháng)
+
+- Người dùng: 8
+- Phiếu khám/ngày: Không giới hạn
+- Hóa đơn/ngày: Không giới hạn
+- Chọn Ultra
+
+## System — Tùy biến doanh nghiệp
+
+Không giới hạn người dùng, tính năng đầy đủ + hỗ trợ riêng
+
+Liên hệ tư vấn
+
+Giá niêm yết chưa bao gồm VAT (nếu có)
+
+## So sánh chi tiết
+
+Đầy đủ 38 dòng tính năng theo bảng báo giá chính thức. Hạn mức reset theo ngày.
+
+| Tính năng | Free | Pro | Pro+ | Ultra | System |
+| --- | --- | --- | --- | --- | --- |
+| Tổng số tính năng | 20 | 24 | 28 | 37 | 38 |
+| Dashboard | Không | Xem | Tuỳ chỉnh | Tuỳ chỉnh | Tuỳ chỉnh |
+| Mẫu phiếu khám | 2 | 3 | 7 | Tuỳ chỉnh | Tuỳ chỉnh |
+| Danh sách khách hàng | Có | Có | Có | Có | Có |
+| Thêm mới/Lọc/Tìm kiếm KH | Có | Có | Có | Có | Có |
+| Quản lý thông tin bệnh nhân, gắn nhãn phân loại | Có | Có | Có | Có | Có |
+| Quản lý lịch sử khám (nhanh) | Có | Có | Có | Có | Có |
+| Gửi khảo sát kiểm soát cận thị (tuỳ chỉnh) qua Zalo | Có | Có | Có | Có | Có |
+| Lưu dữ liệu ảnh (local) | Không | Không | Không | Có | Có |
+| Quản lý lịch sử hoá đơn (nhanh tại trang bệnh nhân) | Không | Có | Có | Có | Có |
+| Theo dõi tiến triển bệnh (KSCT, Nhược thị...) | Không | Không | Không | Có | Có |
+| In mẫu Scan / Scan phiếu khám | Không | Không | Không | Có | Có |
+| Gửi kết quả khám qua Email/Zalo | Không | Không | Có | Có | Có |
+| Đặt lịch khám | Không | Không | Không chia ca | Full | Full |
+| Hoá đơn bán hàng (Thêm/Sửa/Xoá/Tìm kiếm) | Có | Có | Có | Có | Có |
+| Hoá đơn Chi phí (Thêm/Sửa/Xoá/Tìm kiếm) | Có | Có | Có | Có | Có |
+| Sổ quỹ (Thu/Chi) | Không | Xem | Tuỳ chỉnh | Tuỳ chỉnh | Tuỳ chỉnh |
+| Báo cáo tài chính/thuế | Không | Không | Không | Có | Có |
+| Dashboard & Báo cáo kho | Không | Không | Không | Có | Có |
+| Theo dõi tồn kho | Có | Có | Có | Có | Có |
+| Quản lý nhà cung cấp | Có | Có | Có | Có | Có |
+| Quản lý danh mục hàng hoá | Có | Có | Có | Có | Có |
+| Quản lý danh sách sản phẩm | Có | Có | Có | Có | Có |
+| Tạo/Thêm sản phẩm nhanh (10.000sp/phút) | Không | Không | Có | Có | Không |
+| Đặt hàng và nhập kho | Có | Có | Có | Có | Có |
+| Tạo phiếu nhập hàng nhanh (10.000sp/phút) | Không | Không | Có | Có | Có |
+| Quản lý nhãn dán | Có | Có | Có | Có | Có |
+| Chuyển kho | Không | Không | Không | Có | Có |
+| Đo KCDT AI | Có | Có | Có | Có | Có |
+| Tiên lượng và So sánh phác đồ KSCT | Có | Có | Có | Có | Có |
+| Bảng thị lực | Có | Có | Có | Có | Có |
+| Công cụ tính khoảng cách đỉnh | Có | Có | Có | Có | Có |
+| Chuyển đổi CS Kính gọng sang KTX | Có | Có | Có | Có | Có |
+| Quản lý hệ thống (chuỗi) | Không | Không | Không | Không | Có |
+| Quản lý nhân sự (ca làm, ngày làm, bệnh nhân...) | Không | Không | Không | Có | Có |
+| Thông báo hệ thống (sắp hết hàng, hết hạn...) | Có | Có | Có | Có | Có |
+| Cấu hình/Gửi thông báo | Không | Không | Không | Có | Có |
+| Tải dữ liệu bệnh án/hoá đơn lưu trữ tại máy | Không | Có | Có | Có | Có |
+| Số tài khoản người dùng | 1 | 2 | 3 | 8 | Vô hạn |
+| Số phiếu khám mỗi ngày | 3 | 30 | 50 | Vô hạn | Vô hạn |
+| Số hoá đơn/phiếu chi trong ngày | 3 | 30 | 50 | Vô hạn | Vô hạn |
+| Tích hợp AI | Không | Không | Không | Có | Có |
+
+* Giá trên chưa bao gồm thuế VAT (nếu có). Vui lòng liên hệ Hotline để được tư vấn gói System.
+
+## Chọn gói và bắt đầu
+
+Thanh toán trực tuyến & kích hoạt tự động đang triển khai. Liên hệ để được hỗ trợ ngay.
+
+Liên hệ tư vấn: https://zalo.me/0339759992
+
+[Về trang chủ](https://www.visiondsoft.com/) · [Chính sách quyền riêng tư](https://www.visiondsoft.com/chinh-sach-bao-mat)
+
+---
+
+# Chính sách quyền riêng tư
+
+URL: https://www.visiondsoft.com/chinh-sach-bao-mat
+
+Cập nhật lần cuối: 18/12/2026
+
+VisionD Soft ("chúng tôi") tôn trọng quyền riêng tư của bạn. Chính sách này giải thích dữ liệu nào chúng tôi thu thập khi bạn sử dụng website **visiondsoft.com**, phần mềm VisionD Soft và các công cụ đăng nội dung lên mạng xã hội do chúng tôi vận hành, cũng như cách chúng tôi sử dụng và bảo vệ dữ liệu đó.
+
+## 1. Dữ liệu chúng tôi thu thập
+
+**Khi bạn dùng website:** website không yêu cầu tạo tài khoản. Biểu mẫu đăng ký dùng thử chỉ soạn sẵn tin nhắn (tên cơ sở, họ tên, số điện thoại) và mở Zalo để bạn tự gửi cho chúng tôi; website không lưu các thông tin này trên máy chủ. Nhà cung cấp hạ tầng lưu trữ website có thể ghi nhật ký kỹ thuật cơ bản (địa chỉ IP, loại trình duyệt, thời gian truy cập) để vận hành và bảo mật dịch vụ.
+
+**Khi bạn liên hệ với chúng tôi** qua Zalo, điện thoại hoặc email: chúng tôi nhận được những thông tin bạn chủ động cung cấp (họ tên, số điện thoại, tên cơ sở, nội dung trao đổi).
+
+**Khi bạn sử dụng phần mềm VisionD Soft:** dữ liệu do cơ sở của bạn nhập vào phần mềm (thông tin khách hàng, hồ sơ khám, lịch hẹn…) thuộc quyền sở hữu của cơ sở đó. Chúng tôi chỉ xử lý dữ liệu này để cung cấp, duy trì và hỗ trợ dịch vụ theo thỏa thuận với cơ sở.
+
+## 2. Mục đích sử dụng
+
+- Trả lời yêu cầu tư vấn, đăng ký dùng thử và hỗ trợ khách hàng.
+- Cung cấp, vận hành, bảo trì và cải thiện phần mềm, website.
+- Bảo đảm an toàn, phòng chống gian lận và tuân thủ quy định pháp luật.
+
+Chúng tôi không bán dữ liệu cá nhân và không dùng dữ liệu của bạn cho quảng cáo của bên thứ ba.
+
+## 3. Công cụ đăng nội dung lên YouTube và Facebook
+
+Chúng tôi sử dụng một ứng dụng nội bộ ("Hermes YouTube", cùng các ứng dụng Meta do chúng tôi quản lý) để đăng video và bài viết do chính chúng tôi sản xuất lên các kênh YouTube và Fanpage Facebook mà chúng tôi sở hữu hoặc được chủ sở hữu ủy quyền quản lý. Ứng dụng này không dành cho người dùng bên ngoài.
+
+**Dữ liệu Google/YouTube được truy cập:** quyền tải video lên kênh (youtube.upload) và quyền đọc thông tin cơ bản của kênh như tên và mã kênh (youtube.readonly). Dữ liệu này chỉ được dùng để tải video lên đúng kênh và xác nhận kênh đã kết nối; không được chia sẻ, bán hay dùng cho mục đích khác. Mã xác thực được lưu cục bộ, có giới hạn quyền truy cập, trên thiết bị của chúng tôi.
+
+Việc sử dụng và chuyển giao thông tin nhận được từ Google API tuân thủ [Chính sách dữ liệu người dùng của Google API Services](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu Sử dụng có giới hạn (Limited Use). Khi dùng tính năng YouTube, bạn đồng thời chịu sự điều chỉnh của [Điều khoản dịch vụ YouTube](https://www.youtube.com/t/terms) và [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy). Bạn có thể thu hồi quyền truy cập bất cứ lúc nào tại [trang quyền của Tài khoản Google](https://myaccount.google.com/permissions).
+
+Với Facebook, chúng tôi chỉ dùng quyền quản lý và đăng bài trên Fanpage (pages_manage_posts, pages_read_engagement, pages_show_list) để đăng nội dung lên các Fanpage được quản lý. Quyền này có thể thu hồi trong phần cài đặt Doanh nghiệp/Ứng dụng của Facebook.
+
+## 4. Chia sẻ dữ liệu
+
+Chúng tôi chỉ chia sẻ dữ liệu trong các trường hợp:
+
+- Với nhà cung cấp hạ tầng (lưu trữ, máy chủ) cần thiết để vận hành dịch vụ, theo nghĩa vụ bảo mật.
+- Với nền tảng mạng xã hội (YouTube, Facebook) khi đăng nội dung theo yêu cầu của chủ kênh/Fanpage.
+- Khi pháp luật hoặc cơ quan nhà nước có thẩm quyền yêu cầu.
+
+## 5. Lưu trữ và bảo vệ dữ liệu
+
+Chúng tôi áp dụng các biện pháp kỹ thuật và tổ chức hợp lý để bảo vệ dữ liệu khỏi truy cập, thay đổi hoặc tiết lộ trái phép, và chỉ lưu trữ dữ liệu trong thời gian cần thiết cho các mục đích nêu trên hoặc theo quy định pháp luật. Không có phương thức truyền tải hay lưu trữ nào an toàn tuyệt đối; nếu xảy ra sự cố, chúng tôi sẽ thông báo cho bên liên quan theo quy định.
+
+## 6. Quyền của bạn
+
+Theo quy định pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền được biết, truy cập, chỉnh sửa, yêu cầu xóa, hạn chế xử lý hoặc rút lại sự đồng ý đối với dữ liệu cá nhân của mình. Hãy liên hệ chúng tôi theo thông tin bên dưới; chúng tôi sẽ phản hồi trong thời gian hợp lý.
+
+## 7. Trẻ em
+
+Dịch vụ của chúng tôi dành cho các cơ sở kinh doanh, không hướng tới trẻ em dưới 16 tuổi.
+
+## 8. Thay đổi chính sách
+
+Chúng tôi có thể cập nhật chính sách này. Phiên bản mới sẽ được đăng tại trang này kèm ngày cập nhật.
+
+## 9. Liên hệ
+
+VisionD Soft — Email: [hello@visiondsoft.com](mailto:hello@visiondsoft.com) — Điện thoại/Zalo: 0339759992
+
+[Trang chủ](https://www.visiondsoft.com/) · [Bảng giá](https://www.visiondsoft.com/bang-gia)

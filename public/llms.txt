@@ -1,0 +1,41 @@
+# VisionD Soft
+
+> Hệ thống quản lý phòng khám và cửa hàng kính mắt: khách hàng, đặt lịch, bán hàng, kho và kiểm soát cận thị (KSCT). Giá công khai, kích hoạt tự động.
+
+VisionD Soft (trên trang chủ: VisionD) là phần mềm vận hành phòng khám trên một màn hình: hồ sơ bệnh nhân, đặt lịch, kho, tài chính và kiểm soát tiến triển cận thị. Slogan đang dùng: Số hoá dữ liệu - Vận hành chuyên nghiệp - Đột phá doanh thu.
+
+Base URL: https://www.visiondsoft.com/
+
+Nội dung đầy đủ dạng Markdown: [llms-full.txt](https://www.visiondsoft.com/llms-full.txt)
+
+## Trang chính
+
+- [Trang chủ](https://www.visiondsoft.com/): Landing VisionD Soft — kiểm soát tiến triển cận thị, quản lý bệnh nhân, phân tích dữ liệu, đặt lịch và các tính năng vận hành.
+- [Bảng giá](https://www.visiondsoft.com/bang-gia): Bảng báo giá Free, Pro, Pro+, Ultra và System; giá niêm yết chưa bao gồm VAT.
+- [Chính sách quyền riêng tư](https://www.visiondsoft.com/chinh-sach-bao-mat): Dữ liệu website thu thập, mục đích sử dụng, bảo vệ và quyền của người dùng. Cập nhật lần cuối 18/12/2026.
+- [Nội dung đầy đủ](https://www.visiondsoft.com/llms-full.txt): Toàn bộ chữ các trang công khai dạng Markdown sạch.
+
+## Liên quan
+
+- [D-VisUp](https://nhuocthi.vn): Phần mềm tập nhược thị, site riêng được liên kết từ chân trang VisionD Soft.
+
+## Dữ kiện chính
+
+- Tên sản phẩm: VisionD Soft
+- Website: https://www.visiondsoft.com (trang chính sách in chữ visiondsoft.com)
+- Email: hello@visiondsoft.com
+- Điện thoại / Zalo: 0339759992 — https://zalo.me/0339759992
+- Facebook: https://www.facebook.com/visiondsoft
+- Cộng đồng Facebook: https://www.facebook.com/groups/2079491886255838
+- Địa chỉ doanh nghiệp: không có trên site
+- Tên pháp nhân: không có trên site
+- Giá niêm yết chưa bao gồm VAT. Hạn mức reset theo ngày. Thanh toán trực tuyến và kích hoạt tự động đang triển khai.
+- Free: 0đ/ngày, Miễn phí, 20 tính năng, 1 người dùng, 3 phiếu khám/ngày, 3 hóa đơn/ngày, không tích hợp AI
+- Pro: ~8.082đ/ngày (~245.833đ/tháng), 24 tính năng, 2 người dùng, 30 phiếu khám/ngày, 30 hóa đơn/ngày, không tích hợp AI
+- Pro+: ~13.562đ/ngày (~412.500đ/tháng), 28 tính năng, 3 người dùng, 50 phiếu khám/ngày, 50 hóa đơn/ngày, không tích hợp AI
+- Ultra: ~24.521đ/ngày (~745.833đ/tháng), 37 tính năng, 8 người dùng, phiếu khám và hóa đơn không giới hạn, có AI, badge Khuyên dùng; trang giá ghi gói Ultra được khuyên dùng cho phòng khám chuyên sâu
+- System: Liên hệ, Tùy biến doanh nghiệp, 38 tính năng, không giới hạn người dùng, hỗ trợ riêng
+- Tính năng nêu trên trang chủ: kiểm soát tiến triển cận thị; cá nhân hoá dữ liệu bệnh nhân; cập nhật nghiên cứu khoa học mới nhất hằng năm; số hóa toàn bộ bệnh án điện tử; phân tích sâu hiệu quả thực tế các phương pháp KSCT; tự động nhắc lịch qua Email hoặc Zalo; tạo ma trận tròng kính, nhập hàng nghìn sản phẩm trong 1 phút; sổ quỹ và báo cáo tài chính; xuất hóa đơn và báo cáo thuế không cần kế toán; phân quyền chặt chẽ; đo thông số gọng và KCĐT AI chính xác tới 0.01mm; xây dựng phác đồ KSCT, tiên lượng nguy cơ tiến triển cận thị cá nhân hoá
+- Bảng giá có 38 dòng tính năng, gồm đo KCDT AI, tiên lượng và so sánh phác đồ KSCT, bảng thị lực, tạo/thêm sản phẩm nhanh (10.000sp/phút) trên một số gói
+- Dịch vụ dành cho cơ sở kinh doanh, không hướng tới trẻ em dưới 16 tuổi
+- Website không yêu cầu tạo tài khoản; biểu mẫu dùng thử chỉ soạn tin Zalo, không lưu trên máy chủ website

@@ -60,7 +60,7 @@ export function LandingFeatureSlider() {
         ref={scrollRef}
         className="apple-slider flex snap-x snap-mandatory gap-5 overflow-x-auto px-6 md:px-[max(1.5rem,calc((100vw-1024px)/2))]"
       >
-        {LANDING_SLIDES.map((slide, index) => (
+        {LANDING_SLIDES.map(slide => (
           <article
             key={`${slide.index}-${slide.title}`}
             className="group relative flex w-[300px] shrink-0 snap-start flex-col rounded-3xl bg-apple-muted px-4 pt-3 pb-3 sm:w-[450px] sm:px-5 sm:pt-4 sm:pb-3"

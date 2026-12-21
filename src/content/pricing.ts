@@ -142,7 +142,7 @@ export const PRICING_FEATURE_ROWS: PricingFeatureRow[] = [
   { label: "Quản lý nhà cung cấp", free: true, pro: true, pro_plus: true, ultra: true, system: true },
   { label: "Quản lý danh mục hàng hoá", free: true, pro: true, pro_plus: true, ultra: true, system: true },
   { label: "Quản lý danh sách sản phẩm", free: true, pro: true, pro_plus: true, ultra: true, system: true },
-  { label: "Tạo/Thêm sản phẩm nhanh (10.000sp/phút)", free: false, pro: false, pro_plus: true, ultra: true, system: false },
+  { label: "Tạo/Thêm sản phẩm nhanh (10.000sp/phút)", free: false, pro: false, pro_plus: true, ultra: true, system: true },
   { label: "Đặt hàng và nhập kho", free: true, pro: true, pro_plus: true, ultra: true, system: true },
   { label: "Tạo phiếu nhập hàng nhanh (10.000sp/phút)", free: false, pro: false, pro_plus: true, ultra: true, system: true },
   { label: "Quản lý nhãn dán", free: true, pro: true, pro_plus: true, ultra: true, system: true },

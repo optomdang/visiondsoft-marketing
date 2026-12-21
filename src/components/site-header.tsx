@@ -52,12 +52,23 @@ export function SiteFooter() {
     <footer className="mt-auto border-t border-apple-border/50 bg-white py-12 text-[12px] text-apple-secondary">
       <div className="mx-auto max-w-[1024px] space-y-4 px-6">
         <div className="flex flex-wrap gap-4">
+          <Link href="/" className="hover:text-apple-text">
+            Trang chủ
+          </Link>
           <Link href="/bang-gia" className="hover:text-apple-text">
             Bảng giá
           </Link>
           <Link href="/chinh-sach-bao-mat" className="hover:text-apple-text">
             Chính sách quyền riêng tư
           </Link>
+          <a
+            href="https://nhuocthi.vn"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-apple-text"
+          >
+            D-VisUp
+          </a>
           <a href="mailto:hello@visiondsoft.com" className="hover:text-apple-text">
             hello@visiondsoft.com
           </a>
