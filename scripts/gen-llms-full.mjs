@@ -35,6 +35,17 @@ const {
   SITE_NAME,
   SITE_URL,
 } = await import("../src/lib/site.ts");
+const { NAP, NAP_ZALO_URL } = await import("../src/content/nap.ts");
+const { loadSeoDoc, plainText } = await import("../src/lib/seo-markdown.ts");
+
+const SEO_PAGES = [
+  "visiondsoft__trang-chu.md",
+  "visiondsoft__bang-gia-faq.md",
+  "visiondsoft__phan-mem-cua-hang-kinh.md",
+  "visiondsoft__phan-mem-ban-hang-phong-kham.md",
+  "visiondsoft__kiem-soat-can-thi.md",
+  "visiondsoft__cong-cu-mien-phi.md",
+];
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outFile = join(root, "public/llms-full.txt");
@@ -226,6 +237,54 @@ function pricingMarkdown() {
   return lines.join("\n");
 }
 
+function seoDocMarkdown(filename) {
+  const doc = loadSeoDoc(filename);
+  const lines = [
+    `# ${doc.h1}`,
+    "",
+    `URL: ${SITE_URL}${doc.url === "/" ? "/" : doc.url}`,
+    "",
+    `Trả lời nhanh: ${plainText(doc.answerSummary)}`,
+    "",
+  ];
+
+  for (const block of doc.blocks) {
+    if (block.type === "h2") lines.push(`## ${plainText(block.text)}`, "");
+    else if (block.type === "h3") lines.push(`### ${plainText(block.text)}`, "");
+    else if (block.type === "p" || block.type === "quote") lines.push(plainText(block.text), "");
+    else if (block.type === "ul") {
+      for (const item of block.items) lines.push(`- ${plainText(item)}`);
+      lines.push("");
+    } else if (block.type === "ol") {
+      block.items.forEach((item, index) => lines.push(`${index + 1}. ${plainText(item)}`));
+      lines.push("");
+    } else if (block.type === "table") {
+      lines.push(`| ${block.headers.map(plainText).join(" | ")} |`);
+      lines.push(`| ${block.headers.map(() => "---").join(" | ")} |`);
+      for (const row of block.rows) lines.push(`| ${row.map(plainText).join(" | ")} |`);
+      lines.push("");
+    }
+  }
+
+  if (doc.faqs.length) {
+    lines.push("## Câu hỏi thường gặp", "");
+    for (const item of doc.faqs) {
+      lines.push(`### ${plainText(item.q)}`, "", plainText(item.a), "");
+    }
+  }
+
+  if (doc.sources.length) {
+    lines.push("## Nguồn nghiên cứu", "");
+    for (const source of doc.sources) {
+      lines.push(source.href ? `- [${source.label}](${source.href})` : `- ${source.label}`);
+    }
+    lines.push("");
+  }
+
+  lines.push("Nội dung được biên soạn và duyệt bởi Chuyên gia VisionD Soft. Cập nhật: 21/12/2026.", "");
+  return lines.join("\n");
+}
+
 function buildDocument() {
   return [
     `# ${SITE_NAME} — nội dung đầy đủ`,
@@ -239,10 +298,16 @@ function buildDocument() {
     `- Trang chủ: ${SITE_URL}/`,
     `- Sản phẩm: ${SITE_URL}/#san-pham`,
     `- Báo giá / Bảng giá: ${SITE_URL}/bang-gia`,
+    `- Phần mềm cửa hàng kính: ${SITE_URL}/phan-mem-cua-hang-kinh`,
+    `- Phần mềm bán hàng phòng khám: ${SITE_URL}/phan-mem-ban-hang-phong-kham`,
+    `- Kiểm soát cận thị: ${SITE_URL}/kiem-soat-can-thi`,
+    `- Công cụ miễn phí: ${SITE_URL}/cong-cu-mien-phi`,
     `- Chính sách quyền riêng tư: ${SITE_URL}/chinh-sach-bao-mat`,
     `- D-VisUp: https://nhuocthi.vn`,
     `- Email: ${SITE_EMAIL}`,
-    `- Điện thoại / Zalo: ${CONTACT_LINKS.phone} — ${CONTACT_LINKS.zalo}`,
+    `- Văn phòng: ${NAP.addressDisplay}`,
+    `- Điện thoại / Zalo: ${NAP.phone} — ${NAP_ZALO_URL}`,
+    `- YouTube: ${NAP.youtube}`,
     `- Facebook: ${CONTACT_LINKS.facebook}`,
     `- Cộng đồng: ${CONTACT_LINKS.community}`,
     `- Bản quyền © ${new Date().getFullYear()} VisionD Soft. Bảo lưu mọi quyền.`,
@@ -259,6 +324,7 @@ function buildDocument() {
     "",
     privacyMarkdown(),
     "",
+    ...SEO_PAGES.flatMap(filename => ["---", "", seoDocMarkdown(filename), ""]),
   ].join("\n");
 }
 

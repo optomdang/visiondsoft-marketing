@@ -3,19 +3,25 @@ import Link from "next/link";
 import { PricingCards } from "@/components/pricing-cards";
 import { PricingComparisonTable } from "@/components/pricing-comparison";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { AnswerSummary } from "@/components/seo/AnswerSummary";
+import { ContentCredit } from "@/components/seo/ContentCredit";
+import { FaqSection } from "@/components/seo/FaqSection";
 import { CONTACT_LINKS } from "@/content/contact";
 import { PLAN_TIERS, PRICING_FEATURE_ROWS } from "@/content/pricing";
 import { pageMetadata } from "@/lib/seo";
+import { loadSeoDoc } from "@/lib/seo-markdown";
 import {
   breadcrumbJsonLd,
   softwareApplicationJsonLd,
 } from "@/lib/structured-data";
 
+const pricingSeo = loadSeoDoc("visiondsoft__bang-gia-faq.md");
+
 export const metadata: Metadata = pageMetadata({
-  title: "Bảng giá",
-  description:
-    "Bảng giá VisionD Soft: Free, Pro, Pro+, Ultra và System. Giá công khai chưa VAT — phù hợp cửa hàng kính và phòng khám mắt.",
+  title: pricingSeo.title,
+  description: pricingSeo.description,
   path: "/bang-gia",
+  absoluteTitle: true,
 });
 
 export default function BangGiaPage() {
@@ -38,6 +44,11 @@ export default function BangGiaPage() {
           Hệ thống tích hợp công nghệ AI, khuyến nghị chuyên gia, dữ liệu nghiên cứu khoa học cập nhật mới nhất.
           Gói <strong>Ultra</strong> được khuyên dùng cho phòng khám chuyên sâu.
         </p>
+        <AnswerSummary className="mt-5 rounded-2xl border border-brand-100 bg-brand-50/40 p-4">
+          <p>
+            <strong>Trả lời nhanh:</strong> {pricingSeo.answerSummary}
+          </p>
+        </AnswerSummary>
       </div>
 
       <div className="mt-10">
@@ -101,6 +112,9 @@ export default function BangGiaPage() {
           </Link>
         </div>
       </section>
+
+      <FaqSection className="mt-14" items={pricingSeo.faqs} />
+      <ContentCredit reviewer="Chuyên gia VisionD Soft" />
     </div>
   );
 }

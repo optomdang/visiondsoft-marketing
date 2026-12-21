@@ -1,6 +1,6 @@
 # VisionD Soft
 
-> Hệ thống quản lý phòng khám và cửa hàng kính mắt: khách hàng, đặt lịch, bán hàng, kho và kiểm soát cận thị (KSCT). Giá công khai, kích hoạt tự động.
+> Phần mềm quản lý phòng khám mắt, theo dõi bệnh nhân, KSCT, kho tròng ma trận, sổ quỹ. Miễn phí năm đầu gói Ultra (phòng khám) và Pro+ (cửa hàng kính).
 
 VisionD Soft (trên trang chủ: VisionD) là phần mềm vận hành phòng khám trên một màn hình: hồ sơ bệnh nhân, đặt lịch, kho, tài chính và kiểm soát tiến triển cận thị. Slogan đang dùng: Số hoá dữ liệu - Vận hành chuyên nghiệp - Đột phá doanh thu.
 
@@ -12,6 +12,10 @@ Nội dung đầy đủ dạng Markdown: [llms-full.txt](https://www.visiondsoft
 
 - [Trang chủ](https://www.visiondsoft.com/): Landing VisionD Soft — kiểm soát tiến triển cận thị, quản lý bệnh nhân, phân tích dữ liệu, đặt lịch và các tính năng vận hành.
 - [Bảng giá](https://www.visiondsoft.com/bang-gia): Bảng báo giá Free, Pro, Pro+, Ultra và System; giá niêm yết chưa bao gồm VAT.
+- [Phần mềm cửa hàng kính](https://www.visiondsoft.com/phan-mem-cua-hang-kinh): Phần mềm quản lý cửa hàng kính mắt VisionD Soft: tạo ma trận tròng kính 10.000sp/phút, đo thông số gọng & KCĐT AI tới 0,01mm, bán hàng và tồn kho.
+- [Phần mềm bán hàng phòng khám](https://www.visiondsoft.com/phan-mem-ban-hang-phong-kham): Phần mềm bán hàng cho phòng khám VisionD Soft: hoá đơn bán hàng & chi phí, sổ quỹ thu chi, báo cáo thuế hộ kinh doanh (TT 152/2025, TT 50/2026).
+- [Kiểm soát cận thị](https://www.visiondsoft.com/kiem-soat-can-thi): Phần mềm kiểm soát cận thị VisionD Soft: theo dõi tiến triển cận thị trẻ em, tiên lượng nguy cơ, xây dựng phác đồ KSCT và phân tích hiệu quả điều trị.
+- [Công cụ miễn phí](https://www.visiondsoft.com/cong-cu-mien-phi): Miễn phí năm đầu gói Ultra (phòng khám) và Pro+ (cửa hàng kính), gói Free 0đ/ngày cùng 5 công cụ khúc xạ miễn phí: đo KCĐT AI 0,01mm, tiên lượng KSCT.
 - [Chính sách quyền riêng tư](https://www.visiondsoft.com/chinh-sach-bao-mat): Dữ liệu website thu thập, mục đích sử dụng, bảo vệ và quyền của người dùng. Cập nhật lần cuối 18/12/2026.
 - [Nội dung đầy đủ](https://www.visiondsoft.com/llms-full.txt): Toàn bộ chữ các trang công khai dạng Markdown sạch.
 
@@ -24,10 +28,12 @@ Nội dung đầy đủ dạng Markdown: [llms-full.txt](https://www.visiondsoft
 - Tên sản phẩm: VisionD Soft
 - Website: https://www.visiondsoft.com (trang chính sách in chữ visiondsoft.com)
 - Email: hello@visiondsoft.com
+- Văn phòng: 458 Minh Khai, Phường Vĩnh Tuy, Hà Nội
 - Điện thoại / Zalo: 0339759992 — https://zalo.me/0339759992
+- YouTube: https://www.youtube.com/@VisionDSoft
 - Facebook: https://www.facebook.com/visiondsoft
 - Cộng đồng Facebook: https://www.facebook.com/groups/2079491886255838
-- Địa chỉ doanh nghiệp: không có trên site
+- Địa chỉ doanh nghiệp: 458 Minh Khai, Phường Vĩnh Tuy, Hà Nội
 - Tên pháp nhân: không có trên site
 - Giá niêm yết chưa bao gồm VAT. Hạn mức reset theo ngày. Thanh toán trực tuyến và kích hoạt tự động đang triển khai.
 - Free: 0đ/ngày, Miễn phí, 20 tính năng, 1 người dùng, 3 phiếu khám/ngày, 3 hóa đơn/ngày, không tích hợp AI

@@ -9,10 +9,16 @@ Nguồn: các trang công khai của https://www.visiondsoft.com. Chỉ gồm ch
 - Trang chủ: https://www.visiondsoft.com/
 - Sản phẩm: https://www.visiondsoft.com/#san-pham
 - Báo giá / Bảng giá: https://www.visiondsoft.com/bang-gia
+- Phần mềm cửa hàng kính: https://www.visiondsoft.com/phan-mem-cua-hang-kinh
+- Phần mềm bán hàng phòng khám: https://www.visiondsoft.com/phan-mem-ban-hang-phong-kham
+- Kiểm soát cận thị: https://www.visiondsoft.com/kiem-soat-can-thi
+- Công cụ miễn phí: https://www.visiondsoft.com/cong-cu-mien-phi
 - Chính sách quyền riêng tư: https://www.visiondsoft.com/chinh-sach-bao-mat
 - D-VisUp: https://nhuocthi.vn
 - Email: hello@visiondsoft.com
+- Văn phòng: 458 Minh Khai, Phường Vĩnh Tuy, Hà Nội
 - Điện thoại / Zalo: 0339759992 — https://zalo.me/0339759992
+- YouTube: https://www.youtube.com/@VisionDSoft
 - Facebook: https://www.facebook.com/visiondsoft
 - Cộng đồng: https://www.facebook.com/groups/2079491886255838
 - Bản quyền © 2026 VisionD Soft. Bảo lưu mọi quyền.
@@ -204,7 +210,7 @@ Giá niêm yết chưa bao gồm VAT (nếu có)
 | Quản lý nhà cung cấp | Có | Có | Có | Có | Có |
 | Quản lý danh mục hàng hoá | Có | Có | Có | Có | Có |
 | Quản lý danh sách sản phẩm | Có | Có | Có | Có | Có |
-| Tạo/Thêm sản phẩm nhanh (10.000sp/phút) | Không | Không | Có | Có | Không |
+| Tạo/Thêm sản phẩm nhanh (10.000sp/phút) | Không | Không | Có | Có | Có |
 | Đặt hàng và nhập kho | Có | Có | Có | Có | Có |
 | Tạo phiếu nhập hàng nhanh (10.000sp/phút) | Không | Không | Có | Có | Có |
 | Quản lý nhãn dán | Có | Có | Có | Có | Có |
@@ -299,3 +305,496 @@ Chúng tôi có thể cập nhật chính sách này. Phiên bản mới sẽ đ
 VisionD Soft — Email: [hello@visiondsoft.com](mailto:hello@visiondsoft.com) — Điện thoại/Zalo: 0339759992
 
 [Trang chủ](https://www.visiondsoft.com/) · [Bảng giá](https://www.visiondsoft.com/bang-gia)
+
+---
+
+# Phần mềm quản lý phòng khám mắt & cửa hàng kính VisionD Soft
+
+URL: https://www.visiondsoft.com/
+
+Trả lời nhanh: VisionD Soft là phần mềm quản lý phòng khám mắt, phòng khám khúc xạ và cửa hàng kính mắt trên một màn hình. Hệ thống số hoá bệnh án, lịch hẹn, kho tròng ma trận, bán hàng, sổ quỹ và KSCT; miễn phí năm đầu gói Ultra cho phòng khám và Pro+ cho cửa hàng kính.
+
+## Đoạn mở đầu đề xuất (thay thế / bổ sung dưới Hero)
+
+Vận hành phòng khám mắt và cửa hàng kính trên cùng một hệ thống: quản lý hồ sơ bệnh nhân, mẫu phiếu khám nhãn khoa, đặt lịch hẹn tự động qua Email/Zalo, bán hàng, sổ quỹ thu chi, kho tròng kính ma trận và theo dõi tiến triển cận thị (KSCT).
+
+Hệ thống cập nhật dữ liệu nghiên cứu khoa học hằng năm vào các tính năng phân tích, cảnh báo và tiên lượng phác đồ, đồng thời cung cấp bộ công cụ khúc xạ miễn phí ngay trong phần mềm.
+
+## Các phân hệ cốt lõi (giữ nguyên cấu trúc hiện có trên trang chủ)
+
+- Kiểm soát tiến triển cận thị (KSCT): Cá nhân hoá dữ liệu bệnh nhân, theo dõi tiến triển cận thị và nhược thị, phân tích sâu hiệu quả thực tế các phương pháp KSCT.
+- Quản lý bệnh nhân & theo dõi bệnh án điện tử: Lưu hồ sơ tập trung, gắn nhãn phân loại, tra cứu nhanh lịch sử khám và lịch sử hoá đơn ngay tại trang bệnh nhân, lưu dữ liệu ảnh (local từ gói Ultra) và tải dữ liệu lưu trữ tại máy (từ gói Pro).
+- Đặt lịch & hẹn khám: Link đặt lịch, quản lý lịch hẹn (chia ca đầy đủ ở gói Ultra/System), tự động nhắc lịch qua Email hoặc Zalo.
+- Kho hàng & ma trận tròng kính: Tạo ma trận tròng kính và tạo phiếu nhập hàng nhanh tới 10.000 sản phẩm/phút (từ gói Pro+ trở lên: Pro+, Ultra, System), theo dõi tồn kho, in tem mã vạch, quét mã vạch, cảnh báo sắp hết hàng/hết hạn, chuyển kho (từ gói Ultra).
+- Bán hàng, sổ quỹ & báo cáo thuế: Lập hoá đơn bán hàng, hoá đơn chi phí, hỗ trợ hoá đơn điện tử, in bill/hoá đơn, theo dõi sổ quỹ thu/chi (từ gói Pro), hỗ trợ báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026) từ gói Ultra.
+- Tích hợp AI & phân quyền nhân sự: Từ gói Ultra, hệ thống tích hợp AI gồm scan tài liệu (số hoá giấy tờ), chat AI (trợ lý) và đo khoảng cách đồng tử (KCĐT) chính xác bằng AI; đi kèm phân quyền chặt chẽ theo vai trò, quản lý ca làm, ngày làm và bệnh nhân phụ trách.
+- Công cụ khúc xạ & KSCT miễn phí tích hợp: Chỉ cần đăng nhập tài khoản Free (dùng vĩnh viễn) là sử dụng được 5 công cụ: đo thông số gọng và khoảng cách đồng tử (KCĐT) AI chính xác tới 0,01mm, tiên lượng và so sánh phác đồ KSCT, bảng thị lực, tính khoảng cách đỉnh, chuyển đổi công suất kính gọng sang kính tiếp xúc (KTX).
+
+## VisionD Soft phù hợp với mô hình nào?
+
+| Mô hình cơ sở | Nhu cầu chính | Gói VisionD Soft phù hợp |
+| --- | --- | --- |
+| Cửa hàng kính mắt nhỏ / mới mở | Lưu danh sách khách, hoá đơn bán hàng, tồn kho cơ bản, dùng công cụ khúc xạ | Free (0đ/ngày, 1 người dùng) hoặc Pro (~8.082đ/ngày, 2 người dùng) |
+| Cửa hàng kính & đo khúc xạ quy mô vừa | Nhập kho tròng ma trận nhanh, gửi kết quả qua Email/Zalo, 7 mẫu phiếu khám, sổ quỹ tuỳ chỉnh | Pro+ (~13.562đ/ngày, 3 người dùng) |
+| Phòng khám mắt / phòng khám khúc xạ chuyên sâu KSCT | Theo dõi tiến triển cận thị & nhược thị, đặt lịch chia ca, báo cáo thuế hộ kinh doanh (TT 152/2025, TT 50/2026), tích hợp AI (scan tài liệu, chat AI, đo KCĐT AI), không giới hạn phiếu khám | Ultra (~24.521đ/ngày, 8 người dùng — khuyên dùng) |
+| Chuỗi cửa hàng kính, khoa mắt hoặc bệnh viện mắt cần tuỳ biến | Quản lý hệ thống chuỗi, đầy đủ tất cả tính năng, không giới hạn người dùng và hỗ trợ riêng | System (báo giá tuỳ biến theo nhu cầu) |
+
+Chính sách miễn phí năm đầu & thanh toán: Chương trình miễn phí năm đầu bắt đầu triển khai từ 21/12/2026 (chưa có thời hạn, áp dụng cho đến khi có thông báo mới): phòng khám được miễn phí năm đầu gói Ultra, cửa hàng kính được miễn phí năm đầu gói Pro+. Từ năm thứ 2, cơ sở thanh toán theo năm theo gói tự chọn (hỗ trợ tiền mặt, VietQR hoặc chuyển khoản ngân hàng) hoặc chuyển sang dùng gói Free (0đ/ngày, dùng vĩnh viễn); không phát sinh thêm chi phí nào khác (không phí khởi tạo, đào tạo hay gửi tin), nâng cấp gói không mất dữ liệu. Lưu ý: VisionD Soft không có chính sách hoàn tiền.
+
+Lưu ý về phạm vi phần mềm: VisionD Soft được thiết kế chuyên biệt cho phòng khám mắt, phòng khám khúc xạ, cửa hàng kính mắt và quy trình chuyên môn nhãn khoa tại khoa mắt/bệnh viện mắt. Đây không phải hệ thống HIS bệnh viện đa khoa (quản lý nội trú, xét nghiệm đa khoa hay thanh toán BHYT toàn viện).
+
+## Thông tin liên hệ & Kênh hướng dẫn
+
+- Văn phòng: 458 Minh Khai, Phường Vĩnh Tuy, Hà Nội
+- Zalo / Điện thoại: 0339759992
+- Kênh YouTube hướng dẫn sử dụng: https://www.youtube.com/@VisionDSoft
+
+## Câu hỏi thường gặp
+
+### Phần mềm quản lý phòng khám mắt VisionD Soft có những tính năng gì nổi bật?
+
+VisionD Soft tích hợp đầy đủ 38 tính năng quản lý phòng khám mắt và cửa hàng kính, gồm bệnh án điện tử nhãn khoa, đặt lịch hẹn, bán hàng, sổ quỹ, báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026), kho tròng kính ma trận, phân quyền nhân sự và tích hợp AI (scan tài liệu, chat AI, đo KCĐT chính xác). Điểm khác biệt của hệ thống là phân hệ kiểm soát tiến triển cận thị (KSCT) cập nhật nghiên cứu hằng năm cùng 5 công cụ khúc xạ miễn phí tích hợp sẵn.
+
+### VisionD Soft phù hợp với phòng khám mắt hay cửa hàng kính mắt?
+
+Phần mềm đáp ứng cho cả hai mô hình. Cửa hàng kính mắt có thể bắt đầu từ gói Free hoặc Pro để quản lý khách hàng, hoá đơn và tồn kho; các phòng khám mắt và phòng khám khúc xạ chuyên sâu có thể dùng gói Pro+, Ultra hoặc System để mở rộng mẫu phiếu khám, đặt lịch hẹn và theo dõi tiến triển cận thị.
+
+### Phần mềm theo dõi bệnh nhân trên VisionD Soft hỗ trợ lưu trữ những dữ liệu nào?
+
+Hệ thống lưu hồ sơ khách hàng tập trung, gắn nhãn phân loại, lịch sử các lần khám và lịch sử hoá đơn ngay trên cùng một trang bệnh nhân. Từ gói Pro, cơ sở có thể tải dữ liệu bệnh án và hoá đơn về lưu trữ tại máy; từ gói Ultra, hệ thống hỗ trợ thêm lưu dữ liệu ảnh tại máy (local), theo dõi tiến triển bệnh (KSCT, nhược thị) và in/scan phiếu khám.
+
+### Phòng khám nhỏ có dùng được phần mềm quản lý phòng khám VisionD Soft miễn phí không?
+
+Có. Từ ngày 21/12/2026, VisionD Soft áp dụng chính sách miễn phí năm đầu tiên: phòng khám được miễn phí năm đầu gói Ultra và cửa hàng kính được miễn phí năm đầu gói Pro+ (chưa có thời hạn, áp dụng đến khi có thông báo mới), không phát sinh chi phí khởi tạo, đào tạo hay gửi tin. Từ năm thứ 2, bạn thanh toán theo năm cho gói tự chọn theo bảng giá hoặc chuyển sang dùng gói Free (0đ/ngày, dùng vĩnh viễn với 20 tính năng cơ bản, 1 tài khoản, tối đa 3 phiếu khám và 3 hoá đơn/ngày cùng 5 công cụ khúc xạ miễn phí).
+
+### VisionD Soft có dùng được cho bệnh viện mắt hoặc chuỗi phòng khám không?
+
+Gói System là gói cao nhất với đầy đủ tất cả tính năng, hỗ trợ quản lý hệ thống theo chuỗi, không giới hạn số lượng tài khoản người dùng, phiếu khám và hoá đơn mỗi ngày, phù hợp với chuỗi cửa hàng kính hoặc các phòng khám/khoa mắt có nhu cầu tuỳ biến quy trình nhãn khoa. Tuy nhiên, VisionD Soft không phải phần mềm HIS bệnh viện đa khoa; các đơn vị cần triển khai đặc thù nên liên hệ qua Zalo/điện thoại 0339759992 để được tư vấn phạm vi đáp ứng.
+
+### Dữ liệu bệnh án và doanh thu trên VisionD Soft có an toàn không?
+
+Dữ liệu được lưu trữ trên hạ tầng cloud và phân tách độc lập theo từng phòng khám hoặc cửa hàng (multi-tenant), thuộc quyền sở hữu của chính cơ sở đó. Ngoài ra, phần mềm có phân quyền nhân sự chặt chẽ theo vai trò và cho phép tải dữ liệu bệnh án/hoá đơn về lưu trữ tại máy từ gói Pro trở lên.
+
+### Làm sao để đăng ký dùng thử hoặc triển khai VisionD Soft?
+
+Bạn có thể điền tên phòng khám/cửa hàng kính, họ tên và số điện thoại ở biểu mẫu cuối trang chủ hoặc liên hệ trực tiếp qua Zalo/điện thoại 0339759992 (Văn phòng: 458 Minh Khai, Phường Vĩnh Tuy, Hà Nội). Bạn cũng có thể xem trước bảng giá công khai 38 dòng tính năng tại trang /bang-gia và xem video hướng dẫn sử dụng trên kênh YouTube https://www.youtube.com/@VisionDSoft.
+
+Nội dung được biên soạn và duyệt bởi Chuyên gia VisionD Soft. Cập nhật: 21/12/2026.
+
+
+---
+
+# Câu hỏi thường gặp về Bảng giá VisionD Soft
+
+URL: https://www.visiondsoft.com/bang-gia
+
+Trả lời nhanh: VisionD Soft công khai 5 gói: Free 0đ/ngày (dùng vĩnh viễn), Pro ~245.833đ, Pro+ ~412.500đ, Ultra ~745.833đ/tháng và System (chưa VAT, không phí phát sinh). Hiện miễn phí năm đầu gói Ultra cho phòng khám và Pro+ cho cửa hàng kính; năm 2 tự chọn gói hoặc về gói Free.
+
+## Tóm tắt nhanh 5 gói VisionD Soft (để đối chiếu trước FAQ)
+
+| Gói | Giá / ngày (chưa VAT) | Giá tham khảo / tháng | Tính năng | Tài khoản | Phiếu khám / ngày | Hoá đơn / ngày | Tích hợp AI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Free | 0đ | Miễn phí vĩnh viễn | 20 | 1 | 3 | 3 | Không* |
+| Pro | ~8.082đ | ~245.833đ | 24 | 2 | 30 | 30 | Không* |
+| Pro+ | ~13.562đ | ~412.500đ | 28 | 3 | 50 | 50 | Không* |
+| Ultra (Khuyên dùng) | ~24.521đ | ~745.833đ | 37 | 8 | Không giới hạn | Không giới hạn | Có |
+| System (Tuỳ biến) | Liên hệ | Tuỳ biến dự án | 38 (Tất cả) | Không giới hạn | Không giới hạn | Không giới hạn | Có |
+
+\Ghi chú: Hạng mục "Tích hợp AI" (gói Ultra và System) gồm scan tài liệu (số hoá giấy tờ), chat AI (trợ lý) và đo khoảng cách đồng tử (KCĐT) chính xác bằng AI — riêng công cụ Đo KCĐT AI đã có sẵn ở tất cả các gói kể cả Free. Các gói trả phí áp dụng thanh toán theo năm (tiền mặt, VietQR hoặc chuyển khoản ngân hàng); VisionD Soft không có chính sách hoàn tiền.*
+
+## Câu hỏi thường gặp
+
+### Giá phần mềm quản lý phòng khám mắt VisionD Soft là bao nhiêu mỗi tháng?
+
+VisionD Soft công khai 4 gói có mức giá cố định (chưa gồm VAT), thanh toán theo năm: gói Free 0đ/ngày (miễn phí vĩnh viễn), gói Pro khoảng 245.833đ/tháng (~8.082đ/ngày), gói Pro+ khoảng 412.500đ/tháng (~13.562đ/ngày) và gói Ultra khoảng 745.833đ/tháng (~24.521đ/ngày). Với chuỗi cơ sở hoặc nhu cầu tuỳ biến riêng, gói System sẽ được báo giá trực tiếp qua Zalo/điện thoại 0339759992.
+
+### VisionD Soft phù hợp với cửa hàng kính mắt hay phòng khám mắt?
+
+Hệ thống thiết kế cho cả hai mô hình. Cửa hàng kính nhỏ có thể bắt đầu với gói Free hoặc Pro để quản lý khách hàng, tồn kho và bán hàng; cửa hàng có kho tròng lớn nên chọn Pro+ (có tạo sản phẩm và nhập kho nhanh 10.000sp/phút, gửi kết quả qua Email/Zalo). Phòng khám mắt và phòng khám khúc xạ chuyên sâu kiểm soát cận thị nên chọn gói Ultra để dùng đầy đủ theo dõi tiến triển bệnh, đặt lịch chia ca, Tích hợp AI và báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026).
+
+### Giá đã gồm VAT chưa, chu kỳ thanh toán và chính sách hoàn tiền ra sao?
+
+Giá niêm yết trên trang bảng giá chưa bao gồm thuế VAT (nếu có) và không phát sinh chi phí nào khác (không phí khởi tạo, đào tạo hay gửi tin). Các gói trả phí áp dụng thanh toán theo năm bằng tiền mặt, VietQR hoặc chuyển khoản ngân hàng (từ năm thứ 2 trả theo gói tự chọn; dùng gói Free thì vẫn miễn phí vĩnh viễn) và không có chính sách hoàn tiền. Tính năng thanh toán trực tuyến và kích hoạt tự động hiện đang được triển khai; trong thời gian này, bạn liên hệ Zalo/điện thoại 0339759992 để được hỗ trợ kích hoạt.
+
+### Báo cáo thuế hộ kinh doanh và Tích hợp AI ở gói Ultra/System gồm những gì?
+
+Từ gói Ultra và System, VisionD Soft hỗ trợ báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026) — gồm tờ khai hộ kinh doanh 01/CNKD theo TT 50/2026 và đang bổ sung sổ kế toán hộ kinh doanh theo TT 152/2025 (hiện chưa hỗ trợ báo cáo tài chính doanh nghiệp). Mục Tích hợp AI gồm scan tài liệu (số hoá giấy tờ), chat AI (trợ lý) và đo khoảng cách đồng tử (KCĐT) chính xác bằng AI (riêng đo KCĐT AI đã có sẵn từ gói Free).
+
+### Hạn mức phiếu khám và hoá đơn mỗi ngày hoạt động ra sao?
+
+Hạn mức phiếu khám và hoá đơn/phiếu chi trên các gói Free (3/ngày), Pro (30/ngày) và Pro+ (50/ngày) được hệ thống tự động reset theo ngày. Nếu phòng khám có lưu lượng bệnh nhân cao hơn hoặc muốn vận hành không giới hạn số phiếu khám và hoá đơn trong ngày, gói Ultra và System mở giới hạn hoàn toàn.
+
+### Tôi có thể dùng thử phần mềm trước khi mua gói trả phí không?
+
+Có. Từ ngày 21/12/2026, VisionD Soft áp dụng miễn phí năm đầu tiên: phòng khám được miễn phí năm đầu gói Ultra, cửa hàng kính được miễn phí năm đầu gói Pro+ (chưa có thời hạn, áp dụng cho đến khi có thông báo mới), không phát sinh thêm chi phí nào khác. Từ năm thứ 2, bạn tự chọn gói phù hợp và thanh toán theo năm theo bảng giá niêm yết hoặc chuyển sang dùng gói Free (0đ/ngày, dùng vĩnh viễn với 20 tính năng cơ bản và 5 công cụ khúc xạ miễn phí). Liên hệ Zalo/điện thoại 0339759992 để kích hoạt.
+
+### Khi nào nên chọn gói System thay vì gói Ultra?
+
+Gói Ultra đã có 37 tính năng, 8 tài khoản người dùng và không giới hạn phiếu khám, hoá đơn — đáp ứng tốt cho một phòng khám mắt hoặc trung tâm kính quy mô lớn. Bạn nên chọn gói System — gói cao nhất có tất cả tính năng của hệ thống (bao gồm toàn bộ tính năng gói Ultra như tạo/thêm sản phẩm nhanh 10.000sp/phút cùng tính năng Quản lý hệ thống chuỗi) — khi vận hành nhiều chi nhánh, cần không giới hạn tài khoản người dùng và cần hỗ trợ tuỳ biến riêng.
+
+### Dữ liệu khách hàng và bệnh án có an toàn nếu tôi nâng cấp hoặc ngừng sử dụng?
+
+Dữ liệu trên VisionD Soft được lưu trên hạ tầng cloud và phân tách độc lập theo từng phòng khám/cửa hàng (multi-tenant), thuộc quyền sở hữu của cơ sở bạn. Khi nâng cấp gói, dữ liệu hiện có được giữ nguyên hoàn toàn, không mất dữ liệu và không phát sinh vấn đề; ngoài ra từ gói Pro trở lên, bạn có thể chủ động tải dữ liệu bệnh án và hoá đơn về lưu trữ tại máy tính của phòng khám bất cứ lúc nào.
+
+Nội dung được biên soạn và duyệt bởi Chuyên gia VisionD Soft. Cập nhật: 21/12/2026.
+
+
+---
+
+# Phần mềm quản lý cửa hàng kính mắt VisionD Soft
+
+URL: https://www.visiondsoft.com/phan-mem-cua-hang-kinh
+
+Trả lời nhanh: VisionD Soft là phần mềm quản lý cửa hàng kính mắt chuyên ngành. Hệ thống hỗ trợ tạo ma trận tròng kính 10.000 sản phẩm/phút, đo thông số gọng và KCĐT AI chính xác 0,01mm, in tem mã vạch, quét mã vạch, in bill/hoá đơn điện tử và quản lý tồn kho tập trung.
+
+## Vì sao cửa hàng kính mắt cần phần mềm chuyên ngành?
+
+Cửa hàng kính thuốc khác với cửa hàng bán lẻ thông thường ở hai điểm khó: mỗi dòng tròng kính có hàng trăm đến hàng nghìn biến thể theo độ cầu (SPH) và độ loạn (CYL), đồng thời mỗi đơn bán hàng đều gắn liền với thông số khúc xạ, khoảng cách đồng tử và lịch sử đeo kính của khách hàng.
+
+Nếu dùng sổ sách hoặc phần mềm bán lẻ phổ thông, nhân viên phải nhập tay từng độ tròng rất tốn thời gian và khó tra lại độ kính cũ khi khách quay lại thay tròng hoặc tái khám. VisionD Soft gom toàn bộ quy trình từ đo mắt, tư vấn gọng – tròng, xuất kho đến lưu lịch sử mua hàng vào một hệ thống duy nhất.
+
+## Tính năng cốt lõi cho cửa hàng kính mắt
+
+### 1. Quản lý kho tròng kính theo ma trận độ (nhập nhanh 10.000 sản phẩm/phút)
+
+- Tạo ma trận biến thể tròng kính và thêm danh sách sản phẩm nhanh tới 10.000 sản phẩm/phút (từ gói Pro+ trở lên: Pro+, Ultra và System).
+- Tạo phiếu nhập hàng nhanh (10.000 sản phẩm/phút từ gói Pro+), quản lý nhà cung cấp, danh mục hàng hoá, nhãn dán sản phẩm, in tem mã vạch, quét mã vạch và quy trình đặt hàng – nhập kho.
+- Theo dõi tồn kho thời gian thực, nhận thông báo hệ thống khi sản phẩm sắp hết hàng hoặc sắp hết hạn (có ở mọi gói kể cả Free).
+- Chuyển kho giữa các kho/chi nhánh và xem Dashboard báo cáo kho chuyên sâu (từ gói Ultra).
+
+### 2. Đo thông số gọng kính & khoảng cách đồng tử (KCĐT) bằng AI
+
+- Công cụ Đo KCĐT AI tích hợp sẵn trong tất cả các gói (đăng nhập tài khoản Free là dùng được), giúp xác định chính xác thông số gọng kính tới 0,01mm.
+- Kết hợp cùng các công cụ khúc xạ sẵn có: tính khoảng cách đỉnh, chuyển đổi công suất kính gọng sang kính tiếp xúc (KTX) và bảng thị lực, giúp kỹ thuật viên tư vấn chính xác ngay tại quầy.
+- Video hướng dẫn chi tiết cách thao tác đo thông số gọng & KCĐT bằng AI và các công cụ khúc xạ được đăng tải trên kênh YouTube chính thức: https://www.youtube.com/@VisionDSoft.
+
+### 3. Hồ sơ khách hàng, đơn kính & gửi kết quả qua Email/Zalo
+
+- Lưu đầy đủ danh sách khách hàng, tìm kiếm/lọc nhanh, gắn nhãn phân loại và xem nhanh lịch sử đo khám.
+- Tra cứu lịch sử hoá đơn ngay tại trang khách hàng (từ gói Pro) để biết khách từng cắt tròng gì, gọng gì và vào thời điểm nào.
+- Gửi kết quả khám qua Email/Zalo trực tiếp từ hệ thống (từ gói Pro+, không phát sinh phí gửi tin) với giao diện phiếu khám và hoá đơn hiện đại.
+
+### 4. Bán hàng, in bill/hoá đơn điện tử, sổ quỹ và báo cáo thuế hộ kinh doanh
+
+- Lập hoá đơn bán hàng và hoá đơn chi phí nhanh chóng (thêm, sửa, xoá, tìm kiếm có ở tất cả các gói), hỗ trợ thanh toán tiền mặt, VietQR, chuyển khoản ngân hàng, kèm đầy đủ hoá đơn điện tử, in bill/hoá đơn, in tem mã vạch và quét mã vạch khi bán hàng.
+- Theo dõi sổ quỹ thu/chi (xem ở gói Pro, tuỳ chỉnh từ gói Pro+) và hỗ trợ báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026) từ gói Ultra (hiện chưa hỗ trợ báo cáo tài chính doanh nghiệp).
+- Phân quyền nhân sự chặt chẽ theo vai trò (lễ tân, kỹ thuật viên khúc xạ, quản lý) để kiểm soát dữ liệu và doanh thu.
+
+## Chọn gói VisionD Soft nào cho cửa hàng kính của bạn?
+
+| Tiêu chí | Free (0đ/ngày) | Pro (~8.082đ/ngày) | Pro+ (~13.562đ/ngày) | Ultra (~24.521đ/ngày) | System (Liên hệ) |
+| --- | --- | --- | --- | --- | --- |
+| Giá tham khảo/tháng (chưa VAT) | Miễn phí vĩnh viễn | ~245.833đ | ~412.500đ | ~745.833đ | Tuỳ biến |
+| Số tài khoản người dùng | 1 | 2 | 3 | 8 | Không giới hạn |
+| Phiếu khám & hoá đơn/ngày | 3 / 3 | 30 / 30 | 50 / 50 | Không giới hạn | Không giới hạn |
+| Theo dõi tồn kho, NCC, nhãn dán, mã vạch | Có | Có | Có | Có | Có |
+| Tạo/thêm SP & phiếu nhập hàng nhanh (10.000sp/phút) | Không | Không | Có | Có | Có |
+| Đo KCĐT AI & công cụ khúc xạ | Có | Có | Có | Có | Có |
+| Sổ quỹ (Thu/Chi) | Không | Xem | Tuỳ chỉnh | Tuỳ chỉnh | Tuỳ chỉnh |
+| Dashboard kho, chuyển kho, báo cáo thuế hộ kinh doanh | Không | Không | Không | Có | Có |
+| Quản lý chuỗi nhiều cửa hàng | Không | Không | Không | Không | Có |
+
+Gợi ý nhanh: Bắt đầu từ 21/12/2026, cửa hàng kính được miễn phí năm đầu gói Pro+ (chưa có thời hạn, áp dụng đến khi có thông báo mới, không phí phát sinh) — đã có sẵn nhập kho nhanh, sổ quỹ tuỳ chỉnh và gửi kết quả qua Email/Zalo. Từ năm thứ 2, cửa hàng tự chọn gói và thanh toán theo năm theo bảng giá (Pro, Pro+, Ultra, System; thanh toán bằng tiền mặt, VietQR hoặc chuyển khoản ngân hàng; VisionD Soft không có chính sách hoàn tiền) hoặc chuyển sang dùng gói Free (0đ/ngày, dùng vĩnh viễn). Trung tâm kính thuốc kết hợp phòng khám khúc xạ/KSCT nên chọn Ultra; chuỗi nhiều chi nhánh chọn System (gói cao nhất, có tất cả tính năng).
+
+## Câu hỏi thường gặp
+
+### Phần mềm cửa hàng kính VisionD Soft nhập kho tròng kính nhiều độ có lâu không?
+
+Không. Từ gói Pro+ trở lên (Pro+, Ultra và System), VisionD Soft có tính năng tạo ma trận tròng kính và tạo/nhập sản phẩm nhanh với tốc độ tới 10.000 sản phẩm/phút. Nhờ đó cửa hàng có thể khởi tạo hàng nghìn biến thể độ cầu, độ loạn, in tem mã vạch và tạo phiếu nhập kho chỉ trong khoảng 1 phút thay vì nhập thủ công từng mã.
+
+### Công cụ đo thông số gọng và KCĐT AI trên VisionD Soft có mất thêm phí không?
+
+Không mất thêm phí mua lẻ. Công cụ đo thông số gọng và khoảng cách đồng tử (KCĐT) AI chính xác tới 0,01mm được tích hợp sẵn trong tất cả các gói của VisionD Soft — chỉ cần đăng nhập tài khoản Free (0đ/ngày, dùng vĩnh viễn) là dùng được ngay.
+
+### Cửa hàng kính nhỏ có thể dùng phần mềm quản lý cửa hàng kính miễn phí không?
+
+Có. Từ ngày 21/12/2026, cửa hàng kính được miễn phí năm đầu gói Pro+ (28 tính năng, 3 tài khoản, tối đa 50 phiếu khám và 50 hoá đơn/ngày, có nhập kho nhanh và sổ quỹ tuỳ chỉnh — chưa có thời hạn, áp dụng đến khi có thông báo mới, không phát sinh chi phí khác). Từ năm thứ 2, bạn có thể chọn gói thanh toán theo năm theo bảng giá hoặc chuyển sang gói Free 0đ/ngày dùng vĩnh viễn (20 tính năng cơ bản, 1 tài khoản, 3 phiếu khám và 3 hoá đơn/ngày cùng bộ công cụ khúc xạ).
+
+### Phần mềm có hỗ trợ chuyển đổi độ kính gọng sang kính áp tròng không?
+
+Có. VisionD Soft tích hợp sẵn công cụ tính khoảng cách đỉnh và công cụ chuyển đổi công suất từ kính gọng sang kính tiếp xúc (KTX) trên mọi gói (đăng nhập tài khoản Free là dùng được), giúp kỹ thuật viên tính nhanh và giảm sai sót khi tư vấn kính áp tròng.
+
+### Khi khách quay lại cắt kính mới, tôi có xem lại được độ kính và hoá đơn cũ không?
+
+Có. Hồ sơ khách hàng lưu tập trung lịch sử đo khám để tra cứu nhanh ở mọi gói. Từ gói Pro trở lên, bạn có thể xem luôn lịch sử hoá đơn ngay tại trang bệnh nhân/khách hàng và tải dữ liệu bệnh án, hoá đơn về lưu trữ tại máy; việc nâng cấp gói không làm mất dữ liệu.
+
+### Chuỗi nhiều cửa hàng kính có quản lý kho và chuyển kho trên VisionD Soft được không?
+
+Có. Tính năng chuyển kho và Dashboard báo cáo kho có từ gói Ultra. Nếu bạn vận hành chuỗi nhiều chi nhánh và cần quản lý hệ thống tập trung với đầy đủ tất cả tính năng và số lượng người dùng không giới hạn, gói System sẽ được tuỳ biến riêng theo quy mô chuỗi.
+
+Nội dung được biên soạn và duyệt bởi Chuyên gia VisionD Soft. Cập nhật: 21/12/2026.
+
+
+---
+
+# Phần mềm bán hàng cho phòng khám mắt VisionD Soft
+
+URL: https://www.visiondsoft.com/phan-mem-ban-hang-phong-kham
+
+Trả lời nhanh: VisionD Soft tích hợp phần mềm bán hàng cho phòng khám mắt ngay trên hệ thống quản lý. Cơ sở lập hoá đơn, xuất hoá đơn điện tử, in bill, mã vạch, theo dõi sổ quỹ thu/chi và báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026).
+
+## Vì sao nên dùng phần mềm bán hàng gắn liền hồ sơ bệnh nhân?
+
+Tại phòng khám mắt và phòng khám khúc xạ, bán hàng không tách rời hoạt động khám bệnh: bệnh nhân sau khi đo thị lực và nhận đơn kính sẽ thanh toán phí khám, gọng kính, tròng kính hoặc sản phẩm chăm sóc mắt ngay tại quầy.
+
+Nếu dùng phần mềm bán hàng rời bên ngoài, lễ tân phải nhập lại thông tin bệnh nhân hai lần và bác sĩ khó đối chiếu lịch sử sử dụng sản phẩm khi bệnh nhân tái khám. Trên VisionD Soft, phiếu khám, kho hàng và hoá đơn nằm chung một luồng dữ liệu, giúp giảm thao tác thừa và hạn chế sai lệch tồn kho – doanh thu.
+
+## Các tính năng bán hàng & tài chính trên VisionD Soft
+
+### 1. Hoá đơn bán hàng, thanh toán, hoá đơn điện tử, in bill & mã vạch
+
+- Tạo, sửa, xoá và tìm kiếm nhanh hoá đơn bán hàng và hoá đơn chi phí (có sẵn trên tất cả các gói từ Free đến System).
+- Hỗ trợ thanh toán linh hoạt bằng tiền mặt, VietQR và chuyển khoản ngân hàng, kèm đầy đủ hoá đơn điện tử, in bill/hoá đơn, in tem mã vạch và quét mã vạch ngay tại quầy thu ngân với giao diện phiếu khám và hoá đơn hiện đại, rõ ràng.
+- Tra cứu lịch sử hoá đơn ngay tại trang bệnh nhân (từ gói Pro trở lên), giúp nắm rõ tổng chi tiêu và các đơn hàng trước đó của từng khách.
+
+### 2. Sổ quỹ (Thu / Chi) & dòng tiền phòng khám
+
+- Tự động tổng hợp các khoản thu từ bán hàng và khoản chi vận hành vào sổ quỹ (Thu/Chi).
+- Gói Pro hỗ trợ xem sổ quỹ; các gói Pro+, Ultra và System cho phép tuỳ chỉnh sổ quỹ linh hoạt theo cơ cấu vận hành của phòng khám.
+
+### 3. Báo cáo thuế hộ kinh doanh & Dashboard chuyên sâu
+
+- Trang Báo cáo thuế (từ gói Ultra trở lên): hỗ trợ báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026) — bao gồm tờ khai hộ kinh doanh 01/CNKD theo TT 50/2026 và đang bổ sung các sổ kế toán hộ kinh doanh theo TT 152/2025 (S1a–S2e-HKD), giúp phòng khám hộ kinh doanh giảm xử lý thủ công. (Lưu ý: phần mềm hiện chưa hỗ trợ báo cáo tài chính doanh nghiệp.)
+- Dashboard báo cáo chuyên sâu về doanh thu, chuyên môn và kho hàng (xem từ gói Pro, tuỳ chỉnh từ gói Pro+), giúp chủ phòng khám theo dõi hiệu quả vận hành theo thời gian thực.
+
+### 4. Liên kết kho hàng, phân quyền thu ngân & lưu trữ dữ liệu
+
+- Kết nối trực tiếp danh mục sản phẩm, tồn kho và cảnh báo sắp hết hàng khi bán ra.
+- Phân quyền chặt chẽ theo vai trò nhân sự (lễ tân, kỹ thuật viên, quản lý) để kiểm soát quyền xem, sửa hoặc xoá hoá đơn.
+- Tải dữ liệu hoá đơn và bệnh án lưu trữ tại máy (từ gói Pro trở lên) để chủ phòng khám chủ động sao lưu hồ sơ nội bộ.
+
+## So sánh tính năng bán hàng & tài chính theo từng gói
+
+| Tính năng bán hàng & tài chính | Free (0đ/ngày) | Pro (~8.082đ/ngày) | Pro+ (~13.562đ/ngày) | Ultra (~24.521đ/ngày) | System (Liên hệ) |
+| --- | --- | --- | --- | --- | --- |
+| Hoá đơn/phiếu chi mỗi ngày (reset theo ngày) | 3 | 30 | 50 | Không giới hạn | Không giới hạn |
+| Hoá đơn bán hàng (Thêm/Sửa/Xoá/Tìm) | Có | Có | Có | Có | Có |
+| Hoá đơn chi phí (Thêm/Sửa/Xoá/Tìm) | Có | Có | Có | Có | Có |
+| Lịch sử hoá đơn ngay tại trang bệnh nhân | Không | Có | Có | Có | Có |
+| Sổ quỹ (Thu/Chi) | Không | Xem | Tuỳ chỉnh | Tuỳ chỉnh | Tuỳ chỉnh |
+| Dashboard tổng quan | Không | Xem | Tuỳ chỉnh | Tuỳ chỉnh | Tuỳ chỉnh |
+| Báo cáo thuế hộ kinh doanh (TT 152/2025, TT 50/2026) | Không | Không | Không | Có | Có |
+| Tải dữ liệu bệnh án/hoá đơn về máy | Không | Có | Có | Có | Có |
+
+Ghi chú: Tất cả mức giá trên là giá niêm yết chưa bao gồm VAT (nếu có), các gói trả phí áp dụng thanh toán theo năm (tiền mặt, VietQR hoặc chuyển khoản ngân hàng), không phát sinh chi phí nào khác (không phí khởi tạo, đào tạo hay gửi tin) và không có chính sách hoàn tiền. Xem đầy đủ 38 dòng tính năng tại /bang-gia.
+
+## Câu hỏi thường gặp
+
+### Phần mềm bán hàng cho phòng khám VisionD Soft có giới hạn số lượng hoá đơn mỗi ngày không?
+
+Tuỳ theo gói dịch vụ bạn chọn. Gói Free hỗ trợ 3 hoá đơn/phiếu chi mỗi ngày, gói Pro hỗ trợ 30/ngày, gói Pro+ hỗ trợ 50/ngày (hạn mức reset theo ngày). Từ gói Ultra và System, phòng khám được lập hoá đơn bán hàng và phiếu chi không giới hạn số lượng mỗi ngày.
+
+### Tôi có thể theo dõi sổ quỹ thu chi và doanh thu ngay trên phần mềm không?
+
+Có. VisionD Soft tách rõ hoá đơn bán hàng và hoá đơn chi phí ở mọi gói. Từ gói Pro, bạn có thể xem sổ quỹ (Thu/Chi) và Dashboard; từ gói Pro+ được tuỳ chỉnh sổ quỹ và Dashboard; từ gói Ultra có thêm trang Báo cáo thuế hỗ trợ báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026).
+
+### Phần mềm bán hàng VisionD Soft có hỗ trợ báo cáo thuế cho hộ kinh doanh không?
+
+Có. Từ gói Ultra và System, VisionD Soft tích hợp trang Báo cáo thuế hỗ trợ báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026), gồm tờ khai hộ kinh doanh 01/CNKD theo TT 50/2026 và đang tiếp tục bổ sung sổ kế toán hộ kinh doanh theo TT 152/2025. Lưu ý: hệ thống hiện chưa hỗ trợ báo cáo tài chính doanh nghiệp.
+
+### Lễ tân có thể xem hoặc sửa sổ quỹ và báo cáo thuế của chủ phòng khám không?
+
+Không, nếu bạn thiết lập phân quyền. VisionD Soft hỗ trợ phân quyền chặt chẽ theo đúng công việc và phạm vi cho phép (lễ tân, kỹ thuật viên, quản lý), giúp tách biệt thao tác thu ngân hằng ngày với dữ liệu sổ quỹ và báo cáo thuế tổng hợp của chủ cơ sở.
+
+### VisionD Soft có xuất được hoá đơn điện tử, in bill và quét mã vạch không?
+
+Có. VisionD Soft hỗ trợ đầy đủ hoá đơn điện tử, in bill/hoá đơn, in tem mã vạch, quét mã vạch và các hình thức thanh toán tiền mặt, VietQR, chuyển khoản ngân hàng ngay trong quy trình bán hàng tại quầy, đồng thời hỗ trợ báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026) từ gói Ultra.
+
+### Khi cần lưu trữ dữ liệu hoá đơn nội bộ, tôi có tải về máy tính được không?
+
+Có. Từ gói Pro trở lên, VisionD Soft cho phép tải dữ liệu bệnh án và hoá đơn về lưu trữ trực tiếp tại máy tính của phòng khám, bên cạnh việc dữ liệu đã được lưu trên hạ tầng cloud phân tách theo từng cơ sở. Nâng cấp gói không làm mất dữ liệu hiện có.
+
+### Phòng khám nhỏ ít khách có cần mua ngay gói Ultra để bán hàng không?
+
+Từ ngày 21/12/2026, VisionD Soft áp dụng miễn phí năm đầu gói Ultra cho phòng khám (chưa có thời hạn, áp dụng đến khi có thông báo mới, không phí phát sinh), nên phòng khám nhỏ vẫn có thể trải nghiệm trọn bộ tính năng bán hàng, sổ quỹ và báo cáo thuế hộ kinh doanh trong năm đầu mà không tốn chi phí gói. Từ năm thứ 2, bạn chủ động chọn gói thanh toán theo năm phù hợp lưu lượng thực tế — Pro (~245.833đ/tháng, 30 hoá đơn/ngày), Pro+ (~412.500đ/tháng, 50 hoá đơn/ngày), Ultra (~745.833đ/tháng, chưa VAT) — hoặc chuyển sang gói Free (0đ/ngày, dùng vĩnh viễn, 3 hoá đơn/ngày). Lưu ý: VisionD Soft không có chính sách hoàn tiền.
+
+Nội dung được biên soạn và duyệt bởi Chuyên gia VisionD Soft. Cập nhật: 21/12/2026.
+
+
+---
+
+# Phần mềm kiểm soát cận thị (KSCT) VisionD Soft
+
+URL: https://www.visiondsoft.com/kiem-soat-can-thi
+
+Trả lời nhanh: VisionD Soft là phần mềm kiểm soát cận thị (KSCT) cho phòng khám mắt và khúc xạ. Hệ thống theo dõi độ cận (khúc xạ) và chiều dài trục nhãn cầu, gửi khảo sát qua Zalo, tiên lượng và so sánh 5 nhóm phương pháp KSCT, vẽ biểu đồ tiến triển và phân tích hiệu quả thực tế.
+
+## Vì sao phòng khám cần phần mềm kiểm soát cận thị chuyên biệt?
+
+Kiểm soát tiến triển cận thị (KSCT) ở trẻ em là quá trình theo dõi kéo dài nhiều năm, đòi hỏi bác sĩ và chuyên viên khúc xạ liên tục đối chiếu dữ liệu giữa các lần tái khám, đánh giá tốc độ tiến triển và điều chỉnh phác đồ kịp thời.
+
+Khi lưu hồ sơ trên giấy hoặc bảng tính rời rạc, phòng khám rất khó dựng biểu đồ tiến triển trực quan để giải thích cho phụ huynh, khó so sánh hiệu quả thực tế giữa các phương pháp KSCT và dễ quên lịch tái khám định kỳ. VisionD Soft số hoá toàn bộ dữ liệu KSCT trên một nền tảng và cập nhật dữ liệu nghiên cứu khoa học mới nhất hằng năm vào hệ thống phân tích và cảnh báo.
+
+## Tính năng kiểm soát cận thị nổi bật trên VisionD Soft
+
+### 1. Tiên lượng nguy cơ & xây dựng phác đồ KSCT cá nhân hoá
+
+- Tiên lượng và So sánh phác đồ KSCT được tích hợp sẵn dưới dạng công cụ miễn phí trong tất cả các gói của VisionD Soft (đăng nhập tài khoản Free là dùng được).
+- Hỗ trợ cá nhân hoá dữ liệu bệnh nhân để đánh giá nguy cơ tiến triển cận thị và so sánh 5 nhóm phương pháp KSCT hiện có trong phần mềm: atropine liều thấp, kính gọng KSCT (MyoCare, Stellest, MyoNice, MyoSmart), kính Ortho-K, kính áp tròng mềm đa tiêu và liệu pháp ánh sáng đỏ, giúp bác sĩ tư vấn minh bạch, trực quan hơn cho phụ huynh ngay tại phòng khám.
+- Cơ sở khoa học của công cụ Tiên lượng & So sánh phác đồ KSCT: công cụ được xây dựng dựa trên 5 nguồn tham chiếu khoa học và đồng thuận quốc tế:
+
+1. Nghiên cứu LAMP 5 năm (Yam và cs., Ophthalmology 2024, PMID: 38494130).
+2. Nghiên cứu LAMP2 (JAMA 2023, PMID: 36786791).
+3. IMI Clinical Management Guidelines (myopiainstitute.org).
+4. Đồng thuận WSPOS về kiểm soát cận thị.
+5. Bách phân vị chiều dài trục nhãn cầu Tideman và cs. 2018 (PMID: 29265742).
+
+### 2. Gửi khảo sát kiểm soát cận thị qua Zalo
+
+- Tính năng gửi khảo sát kiểm soát cận thị (tuỳ chỉnh) qua Zalo có sẵn trên tất cả các gói (kể cả gói Free dùng vĩnh viễn).
+- Giúp phòng khám thu thập trước thông tin thói quen thị giác và tiền sử của bệnh nhân, tiết kiệm thời gian hỏi bệnh trực tiếp và chuẩn hoá dữ liệu đầu vào.
+
+### 3. Biểu đồ theo dõi tiến triển cận thị & phân tích hiệu quả thực tế
+
+- Theo dõi tiến triển bệnh (KSCT, Nhược thị...) chuyên sâu (từ gói Ultra trở lên): tổng hợp dữ liệu hai chỉ số cốt lõi là độ cận (khúc xạ) và chiều dài trục nhãn cầu qua các lần tái khám trên biểu đồ trực quan.
+- Phân tích dữ liệu KSCT: phân tích sâu hiệu quả thực tế các phương pháp kiểm soát cận thị mà phòng khám đang áp dụng, kết hợp dữ liệu nghiên cứu khoa học cập nhật thường xuyên vào tính năng phân tích và cảnh báo.
+- Lưu dữ liệu ảnh (local), in/scan phiếu khám và Tích hợp AI (từ gói Ultra và System): bộ tính năng Tích hợp AI gồm scan tài liệu (số hoá giấy tờ), chat AI (trợ lý) và đo khoảng cách đồng tử (KCĐT) chính xác bằng AI (riêng công cụ đo KCĐT AI đã có sẵn từ gói Free), hỗ trợ phòng khám số hoá hồ sơ khám và thao tác nhanh gọn hơn.
+
+### 4. Hẹn tái khám định kỳ & gửi kết quả tự động
+
+- Đặt lịch khám (không chia ca ở gói Pro+, đầy đủ tính năng chia ca ở gói Ultra và System) cùng cơ chế nhắc lịch tự động qua Email hoặc Zalo, hạn chế tình trạng phụ huynh quên đưa trẻ đi kiểm tra định kỳ.
+- Gửi kết quả khám qua Email/Zalo (từ gói Pro+ trở lên) với giao diện phiếu khám hiện đại, dễ hiểu.
+
+## Quyền lợi tính năng KSCT theo từng gói VisionD Soft
+
+| Tính năng kiểm soát cận thị | Free (0đ/ngày) | Pro (~8.082đ/ngày) | Pro+ (~13.562đ/ngày) | Ultra (~24.521đ/ngày) | System (Liên hệ) |
+| --- | --- | --- | --- | --- | --- |
+| Tiên lượng và So sánh phác đồ KSCT | Có | Có | Có | Có | Có |
+| Gửi khảo sát KSCT (tuỳ chỉnh) qua Zalo | Có | Có | Có | Có | Có |
+| Mẫu phiếu khám | 2 mẫu | 3 mẫu | 7 mẫu | Tuỳ chỉnh | Tuỳ chỉnh |
+| Gửi kết quả khám qua Email/Zalo | Không | Không | Có | Có | Có |
+| Đặt lịch khám | Không | Không | Không chia ca | Full (chia ca) | Full (chia ca) |
+| Theo dõi tiến triển bệnh (KSCT, Nhược thị...) | Không | Không | Không | Có | Có |
+| Lưu dữ liệu ảnh (local) & In/Scan phiếu khám | Không | Không | Không | Có | Có |
+| Tích hợp AI (scan tài liệu, chat AI, đo KCĐT AI*) | Không | Không | Không | Có | Có |
+
+\Riêng công cụ Đo KCĐT AI đã có sẵn ở tất cả các gói kể cả Free; trọn bộ Tích hợp AI (scan tài liệu số hoá giấy tờ, chat AI trợ lý, đo KCĐT chính xác bằng AI) áp dụng từ gói Ultra và System.*
+
+Lưu ý chuyên môn: Các công cụ tiên lượng và so sánh phác đồ KSCT trên VisionD Soft hỗ trợ bác sĩ và chuyên viên khúc xạ phân tích dữ liệu và tư vấn trực quan, không thay thế quyết định khám, chẩn đoán và chỉ định lâm sàng của người hành nghề.
+
+## Câu hỏi thường gặp
+
+### Phần mềm kiểm soát cận thị VisionD Soft hỗ trợ theo dõi những chỉ số nào?
+
+VisionD Soft theo dõi hai chỉ số lâm sàng cốt lõi trong kiểm soát cận thị là độ cận (khúc xạ) và chiều dài trục nhãn cầu. Hệ thống đồng thời cho phép cá nhân hoá dữ liệu bệnh nhân, lập biểu đồ tiến triển qua các lần tái khám, lưu trữ ảnh tại máy và phân tích sâu hiệu quả thực tế các phương pháp KSCT.
+
+### Tôi có thể dùng thử công cụ tiên lượng và xây dựng phác đồ KSCT miễn phí không?
+
+Có. Chỉ cần đăng nhập tài khoản Free (0đ/ngày, dùng vĩnh viễn) là dùng được công cụ Tiên lượng và So sánh phác đồ KSCT cùng tính năng gửi khảo sát KSCT tuỳ chỉnh qua Zalo (video hướng dẫn sử dụng có trên kênh YouTube https://www.youtube.com/@VisionDSoft). Đặc biệt, từ ngày 21/12/2026, VisionD Soft áp dụng miễn phí năm đầu gói Ultra cho phòng khám (chưa có thời hạn, áp dụng đến khi có thông báo mới, không phí phát sinh), giúp cơ sở trải nghiệm trọn vẹn phân hệ theo dõi tiến triển cận thị trước khi tự chọn gói thanh toán theo năm ở năm thứ 2 hoặc chuyển về gói Free.
+
+### Vì sao gói Ultra được khuyên dùng cho phòng khám triển khai kiểm soát cận thị?
+
+Gói Ultra (~24.521đ/ngày, ~745.833đ/tháng, chưa VAT, thanh toán theo năm, không phí phát sinh — đang được miễn phí năm đầu cho phòng khám từ 21/12/2026) là gói đầy đủ các tính năng cốt lõi cho phòng khám KSCT chuyên sâu: theo dõi tiến triển bệnh (KSCT, nhược thị), lưu dữ liệu ảnh tại máy, tuỳ chỉnh mẫu phiếu khám, đặt lịch khám đầy đủ, tích hợp AI và không giới hạn số phiếu khám mỗi ngày. Từ năm thứ 2, phòng khám tự chọn gói thanh toán theo năm theo bảng giá (tiền mặt, VietQR, chuyển khoản ngân hàng; không áp dụng hoàn tiền) hoặc chuyển sang gói Free dùng vĩnh viễn.
+
+### VisionD Soft hỗ trợ theo dõi những phương pháp kiểm soát cận thị nào?
+
+VisionD Soft hỗ trợ theo dõi, tiên lượng và so sánh 5 nhóm phương pháp kiểm soát cận thị có sẵn trong phần mềm: atropine liều thấp, kính gọng KSCT (MyoCare, Stellest, MyoNice, MyoSmart), kính Ortho-K, kính áp tròng mềm đa tiêu và liệu pháp ánh sáng đỏ, kết hợp dữ liệu nghiên cứu khoa học cập nhật hằng năm.
+
+### Phần mềm có tự động nhắc lịch tái khám kiểm soát cận thị cho phụ huynh không?
+
+Có. VisionD Soft tích hợp phân hệ Đặt lịch & Hẹn khám (từ gói Pro+ và đầy đủ chia ca từ gói Ultra), hỗ trợ gửi kết quả khám và tự động nhắc lịch hẹn qua Email hoặc Zalo mà không phát sinh thêm phí gửi tin, giúp phụ huynh không bỏ lỡ mốc kiểm tra định kỳ của trẻ.
+
+### Công cụ tiên lượng phác đồ KSCT dựa trên cơ sở khoa học nào và có được cập nhật không?
+
+Công cụ Tiên lượng và So sánh phác đồ KSCT trên VisionD Soft được xây dựng dựa trên 5 nguồn khoa học và đồng thuận quốc tế: LAMP 5 năm (Yam và cs., Ophthalmology 2024, PMID: 38494130), LAMP2 (JAMA 2023, PMID: 36786791), IMI Clinical Management Guidelines (myopiainstitute.org), đồng thuận WSPOS về kiểm soát cận thị, và bách phân vị chiều dài trục nhãn cầu Tideman và cs. 2018 (PMID: 29265742). Theo công bố trên hệ thống VisionD Soft, dữ liệu nghiên cứu khoa học mới nhất được cập nhật hằng năm vào các tính năng phân tích, cảnh báo và khuyến nghị chuyên môn.
+
+### Tính năng "Tích hợp AI" trên gói Ultra và System của VisionD Soft gồm những gì?
+
+Mục Tích hợp AI trên gói Ultra và System gồm ba tính năng: scan tài liệu (số hoá giấy tờ) giúp lưu trữ nhanh phiếu khám và hồ sơ giấy, chat AI (trợ lý) hỗ trợ tra cứu và thao tác, cùng đo khoảng cách đồng tử (KCĐT) chính xác bằng AI. Riêng công cụ đo KCĐT AI đã được tích hợp sẵn ngay từ gói Free (0đ/ngày, dùng vĩnh viễn).
+
+## Nguồn nghiên cứu
+
+- [PMID: 38494130](https://pubmed.ncbi.nlm.nih.gov/38494130/)
+- [PMID: 36786791](https://pubmed.ncbi.nlm.nih.gov/36786791/)
+- [PMID: 29265742](https://pubmed.ncbi.nlm.nih.gov/29265742/)
+- [IMI Clinical Management Guidelines (myopiainstitute.org)](https://myopiainstitute.org)
+- Đồng thuận WSPOS về kiểm soát cận thị
+
+Nội dung được biên soạn và duyệt bởi Chuyên gia VisionD Soft. Cập nhật: 21/12/2026.
+
+
+---
+
+# Gói Free & Bộ công cụ khúc xạ miễn phí trên VisionD Soft
+
+URL: https://www.visiondsoft.com/cong-cu-mien-phi
+
+Trả lời nhanh: VisionD Soft miễn phí năm đầu gói Ultra cho phòng khám và Pro+ cho cửa hàng kính; từ năm 2 tự chọn gói hoặc về gói Free (0đ/ngày, dùng vĩnh viễn). Đăng nhập tài khoản Free là dùng được 5 công cụ khúc xạ miễn phí như đo KCĐT AI 0,01mm và tiên lượng KSCT.
+
+## Nói rõ về yếu tố "miễn phí" trên VisionD Soft
+
+Để phòng khám mắt và cửa hàng kính chủ động đánh giá trước khi đăng ký, VisionD Soft phân tách minh bạch ba nội dung miễn phí đang áp dụng:
+
+1. Bộ 5 công cụ khúc xạ & KSCT miễn phí tích hợp sẵn: Chỉ cần đăng nhập tài khoản Free là sử dụng được ngay (có mặt ở tất cả các gói).
+2. Gói quản lý Free (0đ/ngày, dùng vĩnh viễn): Hỗ trợ vận hành cơ bản với 20 tính năng, giới hạn 1 người dùng, tối đa 3 phiếu khám/ngày và 3 hoá đơn/phiếu chi/ngày (hạn mức reset theo ngày).
+3. Chính sách miễn phí năm đầu tiên (bắt đầu triển khai từ 21/12/2026, chưa có thời hạn — áp dụng cho đến khi có thông báo mới, không phát sinh chi phí khởi tạo, đào tạo hay gửi tin):
+
+- Phòng khám: Miễn phí năm đầu gói Ultra (37 tính năng, 8 tài khoản, không giới hạn phiếu khám và hoá đơn/ngày).
+- Cửa hàng kính: Miễn phí năm đầu gói Pro+ (28 tính năng, 3 tài khoản, 50 phiếu khám và 50 hoá đơn/ngày).
+- Từ năm thứ 2: Khách hàng tự chọn gói phù hợp và thanh toán theo năm (tiền mặt, VietQR hoặc chuyển khoản ngân hàng) theo đúng mức giá gói đó trên bảng giá, hoặc chuyển sang dùng gói Free (0đ/ngày, dùng vĩnh viễn). Lưu ý: VisionD Soft không có chính sách hoàn tiền.
+
+VisionD Soft không phải phần mềm miễn phí vĩnh viễn không giới hạn mọi tính năng nâng cao. Tuy nhiên, gói Free (0đ/ngày) được dùng vĩnh viễn theo hạn mức cơ bản, và nâng cấp gói không làm mất dữ liệu. Hết năm đầu miễn phí, cơ sở có thể chọn các gói trả phí (Pro, Pro+, Ultra hoặc System) theo bảng giá công khai hoặc chuyển về gói Free.
+
+## 5 công cụ khúc xạ & KSCT miễn phí tích hợp sẵn
+
+| Công cụ miễn phí | Ứng dụng thực tế tại phòng khám mắt & cửa hàng kính | Gói được sử dụng |
+| --- | --- | --- |
+| Đo thông số gọng & KCĐT AI | Xác định chính xác thông số gọng kính và khoảng cách đồng tử (KCĐT) tới 0,01mm bằng AI | Tất cả gói (kể cả Free) |
+| Tiên lượng & So sánh phác đồ KSCT | Tiên lượng nguy cơ tiến triển cận thị cá nhân hoá và so sánh các phác đồ kiểm soát cận thị | Tất cả gói (kể cả Free) |
+| Bảng thị lực | Công cụ bảng thị lực tích hợp sẵn ngay trên hệ thống | Tất cả gói (kể cả Free) |
+| Công cụ tính khoảng cách đỉnh | Quy đổi độ kính chính xác theo khoảng cách đỉnh (vertex distance) khi độ khúc xạ cao | Tất cả gói (kể cả Free) |
+| Chuyển đổi CS Kính gọng sang KTX | Tính nhanh công suất kính tiếp xúc (KTX) tương ứng từ đơn kính gọng | Tất cả gói (kể cả Free) |
+
+Video hướng dẫn sử dụng: Xem hướng dẫn thao tác chi tiết 5 công cụ miễn phí (bao gồm cách đo thông số gọng và KCĐT bằng AI) trên kênh YouTube chính thức của VisionD Soft: https://www.youtube.com/@VisionDSoft.
+
+## Gói Free 0đ/ngày bao gồm những tính năng quản lý nào?
+
+Bên cạnh 5 công cụ khúc xạ trên, gói Free của VisionD Soft cung cấp 20 tính năng phục vụ vận hành cơ bản:
+
+- Quản lý khách hàng & khám bệnh: Danh sách khách hàng, thêm mới/lọc/tìm kiếm khách hàng, gắn nhãn phân loại bệnh nhân, quản lý lịch sử khám (nhanh), 2 mẫu phiếu khám, gửi khảo sát kiểm soát cận thị (tuỳ chỉnh) qua Zalo.
+- Bán hàng cơ bản: Tạo, sửa, xoá và tìm kiếm hoá đơn bán hàng và hoá đơn chi phí.
+- Kho hàng cơ bản: Theo dõi tồn kho, quản lý nhà cung cấp, quản lý danh mục hàng hoá, quản lý danh sách sản phẩm, đặt hàng và nhập kho, quản lý nhãn dán, thông báo hệ thống (sắp hết hàng, hết hạn...).
+
+## So sánh nhanh gói Free và các gói nâng cấp
+
+| Tiêu chí | Free (0đ/ngày) | Pro (~8.082đ/ngày) | Pro+ (~13.562đ/ngày) | Ultra (~24.521đ/ngày) |
+| --- | --- | --- | --- | --- |
+| Tổng số tính năng | 20 | 24 | 28 | 37 |
+| Số tài khoản người dùng | 1 | 2 | 3 | 8 |
+| Phiếu khám mỗi ngày | 3 | 30 | 50 | Không giới hạn |
+| Hoá đơn/phiếu chi mỗi ngày | 3 | 30 | 50 | Không giới hạn |
+| Mẫu phiếu khám | 2 | 3 | 7 | Tuỳ chỉnh |
+| Sổ quỹ (Thu/Chi) & Dashboard | Không | Xem | Tuỳ chỉnh | Tuỳ chỉnh |
+| Tạo SP & nhập kho nhanh 10.000sp/phút | Không | Không | Có | Có |
+| Theo dõi tiến triển KSCT, báo cáo thuế hộ kinh doanh, Tích hợp AI* | Không | Không | Không | Có |
+
+Ghi chú: Giá trên chưa bao gồm VAT (nếu có) và không phát sinh chi phí khác (không phí khởi tạo, đào tạo hay gửi tin). *Hạng mục Tích hợp AI ở gói Ultra/System gồm scan tài liệu (số hoá giấy tờ), chat AI (trợ lý) và đo KCĐT chính xác bằng AI (riêng công cụ Đo KCĐT AI đã có sẵn từ gói Free). Cần triển khai chuỗi với đầy đủ tất cả tính năng và không giới hạn người dùng, xem gói System tại /bang-gia.
+
+## Câu hỏi thường gặp
+
+### Phần mềm quản lý phòng khám mắt VisionD Soft có bản miễn phí thật không?
+
+Có. Từ ngày 21/12/2026, VisionD Soft áp dụng miễn phí năm đầu tiên gói Ultra cho phòng khám và gói Pro+ cho cửa hàng kính (chưa có thời hạn, áp dụng đến khi có thông báo mới), không phát sinh chi phí khác. Từ năm thứ 2, cơ sở tự chọn gói thanh toán theo năm theo bảng giá hoặc chuyển về gói Free 0đ/ngày dùng vĩnh viễn (20 tính năng cơ bản, 1 người dùng, 3 phiếu khám và 3 hoá đơn/ngày kèm 5 công cụ khúc xạ miễn phí).
+
+### Gói Free của VisionD Soft có giới hạn thời gian sử dụng không?
+
+Không. Gói Free (0đ/ngày) của VisionD Soft được sử dụng vĩnh viễn, không giới hạn thời gian. Tài khoản Free đi kèm 20 tính năng quản lý cơ bản, 5 công cụ khúc xạ miễn phí và hạn mức tự động reset mỗi ngày (1 người dùng, 3 phiếu khám/ngày, 3 hoá đơn/ngày).
+
+### Tôi có thể dùng công cụ đo KCĐT AI và tính khoảng cách đỉnh mà không cần mua gói trả phí không?
+
+Có. Bạn chỉ cần đăng nhập tài khoản Free (0đ/ngày, dùng vĩnh viễn) là sử dụng được đầy đủ cả 5 công cụ gồm Đo KCĐT AI (chính xác tới 0,01mm), Tiên lượng và So sánh phác đồ KSCT, Bảng thị lực, Công cụ tính khoảng cách đỉnh và Chuyển đổi công suất kính gọng sang KTX mà không cần mua gói trả phí.
+
+### Gói Free có giới hạn gì so với các gói trả phí Pro, Pro+ và Ultra?
+
+Gói Free giới hạn 1 tài khoản người dùng, 2 mẫu phiếu khám, 3 phiếu khám và 3 hoá đơn mỗi ngày; chưa có sổ quỹ, Dashboard, lịch sử hoá đơn tại trang bệnh nhân, đặt lịch khám, gửi kết quả qua Email/Zalo, nhập kho ma trận 10.000sp/phút, báo cáo thuế cho hộ kinh doanh theo quy định mới (TT 152/2025, TT 50/2026), scan tài liệu/chat AI hay theo dõi tiến triển KSCT. Khi cần các tính năng này, bạn có thể nâng cấp gói tương ứng.
+
+### Khi đang dùng gói Free mà muốn nâng cấp lên Pro hoặc Ultra thì dữ liệu cũ có giữ lại không?
+
+Có. Dữ liệu do cơ sở của bạn nhập vào phần mềm (thông tin khách hàng, hồ sơ khám, hoá đơn...) thuộc quyền sở hữu của cơ sở đó và được giữ nguyên hoàn toàn khi nâng cấp lên gói trả phí — không mất dữ liệu và không phát sinh vấn đề.
+
+### Làm cách nào để bắt đầu dùng gói Free và công cụ miễn phí của VisionD Soft?
+
+Bạn có thể liên hệ trực tiếp qua Zalo/điện thoại 0339759992 hoặc gửi yêu cầu tại biểu mẫu đăng ký trên trang chủ visiondsoft.com để được hỗ trợ thiết lập tài khoản (không thu phí khởi tạo hay đào tạo). Video hướng dẫn sử dụng phần mềm và bộ 5 công cụ miễn phí (gồm đo thông số gọng & KCĐT AI) được đăng tải trên kênh YouTube https://www.youtube.com/@VisionDSoft.
+
+Nội dung được biên soạn và duyệt bởi Chuyên gia VisionD Soft. Cập nhật: 21/12/2026.
+

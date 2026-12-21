@@ -1,4 +1,4 @@
-import { CONTACT_LINKS } from "@/content/contact";
+import { NAP, NAP_ZALO_URL } from "@/content/nap";
 import { PLAN_TIERS, formatPlanPrice } from "@/content/pricing";
 import {
   HOME_DESCRIPTION,
@@ -30,20 +30,28 @@ export function organizationJsonLd() {
     url: SITE_URL,
     logo: absoluteUrl(SITE_LOGO_PATH),
     email: SITE_EMAIL,
+    telephone: NAP.phone,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: NAP.streetAddress,
+      addressLocality: NAP.addressLocality,
+      addressRegion: NAP.addressRegion,
+      addressCountry: NAP.addressCountry,
+    },
+    sameAs: [NAP.youtube],
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: CONTACT_LINKS.phone,
+        telephone: NAP.phone,
         contactType: "customer support",
       },
       {
         "@type": "ContactPoint",
-        url: CONTACT_LINKS.zalo,
+        url: NAP_ZALO_URL,
         contactType: "customer support",
         name: "Zalo",
       },
     ],
-    // TODO(Hermes): sameAs — xác nhận URL mạng xã hội chính thức (Facebook/cộng đồng đang có trên site chưa đưa vào JSON-LD).
   };
 }
 
