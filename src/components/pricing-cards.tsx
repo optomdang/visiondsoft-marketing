@@ -53,7 +53,7 @@ export function PricingCards({ compact = false, planIds }: PricingCardsProps) {
                 {plan.badge}
               </span>
             )}
-            <h2 className="text-lg font-extrabold text-slate-800">{plan.name}</h2>
+            <h3 className="text-lg font-extrabold text-slate-800">{plan.name}</h3>
             <p className="mt-1 text-xs text-slate-500">{plan.featureCount} tính năng</p>
             <div className="mt-4">
               <p className="inline-flex items-end gap-0.5 leading-none">

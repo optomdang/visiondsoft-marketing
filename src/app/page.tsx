@@ -5,56 +5,22 @@ import { ClickableLandingImage } from "@/components/clickable-landing-image";
 import { LandingFeatureSlider } from "@/components/landing-feature-slider";
 import { TrialSignupForm } from "@/components/trial-signup-form";
 import { ZaloMessageButton } from "@/components/zalo-message-button";
-import { JsonLd } from "@/components/seo/JsonLd";
-import { AnswerSummary } from "@/components/seo/AnswerSummary";
-import { ContentCredit } from "@/components/seo/ContentCredit";
-import { FaqSection } from "@/components/seo/FaqSection";
-import { SeoBlocks } from "@/components/seo/SeoBlocks";
 import { ZALO_MESSAGES } from "@/content/contact";
 import {
   LANDING_HERO,
   LANDING_KSCT,
   LANDING_SPLIT,
 } from "@/content/landing";
-import { pageMetadata } from "@/lib/seo";
-import { loadSeoDoc, type SeoBlock } from "@/lib/seo-markdown";
-import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site";
-import { softwareApplicationJsonLd } from "@/lib/structured-data";
 
-const homeSeo = loadSeoDoc("visiondsoft__trang-chu.md");
-
-function sliceBlocks(blocks: SeoBlock[], startHeading: string, endHeading?: string): SeoBlock[] {
-  const start = blocks.findIndex(block => block.type === "h2" && block.text === startHeading);
-  if (start < 0) return [];
-  const from = start + 1;
-  const end = endHeading
-    ? blocks.findIndex((block, index) => index > start && block.type === "h2" && block.text === endHeading)
-    : blocks.length;
-  return blocks.slice(from, end < 0 ? blocks.length : end);
-}
-
-const homeIntro = sliceBlocks(
-  homeSeo.blocks,
-  "Đoạn mở đầu đề xuất (thay thế / bổ sung dưới Hero)",
-  "Các phân hệ cốt lõi (giữ nguyên cấu trúc hiện có trên trang chủ)",
-);
-const homeFit = homeSeo.blocks.slice(
-  homeSeo.blocks.findIndex(
-    block => block.type === "h2" && block.text === "VisionD Soft phù hợp với mô hình nào?",
-  ),
-);
-
-export const metadata: Metadata = pageMetadata({
-  title: HOME_TITLE,
-  description: HOME_DESCRIPTION,
-  path: "/",
-  absoluteTitle: true,
-});
+export const metadata: Metadata = {
+  title: "VisionD Soft — Phần mềm quản lý cửa hàng kính & phòng khám mắt",
+  description:
+    "Vận hành toàn bộ phòng khám trên một màn hình: hồ sơ bệnh nhân, đặt lịch, kho, tài chính và kiểm soát tiến triển cận thị.",
+};
 
 export default function HomePage() {
   return (
     <div className="overflow-x-hidden bg-white">
-      <JsonLd data={softwareApplicationJsonLd()} />
       {/* Hero — dashboard */}
       <section className="bg-apple-muted pt-6 pb-0 text-center sm:pt-8">
         <div className="px-4">
@@ -85,19 +51,6 @@ export default function HomePage() {
             className="object-cover object-top"
             sizes="(max-width: 1440px) 100vw, 1440px"
           />
-        </div>
-      </section>
-
-      <section className="bg-white px-4 py-8 sm:px-6">
-        <div className="mx-auto max-w-3xl">
-          <AnswerSummary className="rounded-2xl border border-brand-100 bg-brand-50/40 p-4">
-            <p>
-              <strong>Trả lời nhanh:</strong> {homeSeo.answerSummary}
-            </p>
-          </AnswerSummary>
-          <div className="mt-6">
-            <SeoBlocks blocks={homeIntro} />
-          </div>
         </div>
       </section>
 
@@ -153,12 +106,6 @@ export default function HomePage() {
 
       <LandingFeatureSlider />
 
-      <section className="bg-white px-4 py-10 sm:px-6">
-        <div className="mx-auto max-w-3xl">
-          <SeoBlocks blocks={homeFit} />
-        </div>
-      </section>
-
       {/* Sign up */}
       <section
         id="contact"
@@ -174,19 +121,8 @@ export default function HomePage() {
             <Link href="/bang-gia" className="text-apple-link hover:underline">
               bảng giá công khai
             </Link>{" "}
-            trước khi đăng ký, hoặc đọc{" "}
-            <Link href="/chinh-sach-bao-mat" className="text-apple-link hover:underline">
-              chính sách quyền riêng tư
-            </Link>
-            .
+            trước khi đăng ký.
           </p>
-        </div>
-      </section>
-
-      <section className="bg-white px-4 py-12 sm:px-6">
-        <div className="mx-auto max-w-3xl">
-          <FaqSection items={homeSeo.faqs} />
-          <ContentCredit reviewer="Chuyên gia VisionD Soft" />
         </div>
       </section>
     </div>

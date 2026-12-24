@@ -1,5 +1,5 @@
 ---
-url: /
+url: /gioi-thieu
 title: "Phần mềm quản lý phòng khám mắt & cửa hàng kính | VisionD"
 description: "Phần mềm quản lý phòng khám mắt, theo dõi bệnh nhân, KSCT, kho tròng ma trận, sổ quỹ. Miễn phí năm đầu gói Ultra (phòng khám) và Pro+ (cửa hàng kính)."
 tu_khoa_chinh: phần mềm quản lý phòng khám mắt
@@ -18,13 +18,13 @@ tu_khoa_phu:
 
 > *Ghi chú triển khai: Bản nháp này viết lại phần mở đầu (Hero + Trả lời nhanh + phân loại đối tượng phù hợp) và bổ sung mục Câu hỏi thường gặp (FAQ) cho trang chủ `/`, giữ nguyên cấu trúc các khối tính năng hiện có (Dashboard tổng quan, Kiểm soát tiến triển cận thị, Quản lý bệnh nhân / Phân tích dữ liệu / Đặt lịch & Hẹn khám, và Slider 8 nhóm tính năng đặc thù).*
 
-## Đoạn mở đầu đề xuất (thay thế / bổ sung dưới Hero)
+## Tổng quan
 
 Vận hành phòng khám mắt và cửa hàng kính trên cùng một hệ thống: quản lý hồ sơ bệnh nhân, mẫu phiếu khám nhãn khoa, đặt lịch hẹn tự động qua Email/Zalo, bán hàng, sổ quỹ thu chi, kho tròng kính ma trận và theo dõi tiến triển cận thị (KSCT).
 
 Hệ thống cập nhật dữ liệu nghiên cứu khoa học hằng năm vào các tính năng phân tích, cảnh báo và tiên lượng phác đồ, đồng thời cung cấp bộ công cụ khúc xạ miễn phí ngay trong phần mềm.
 
-## Các phân hệ cốt lõi (giữ nguyên cấu trúc hiện có trên trang chủ)
+## Các phân hệ cốt lõi
 
 - **Kiểm soát tiến triển cận thị (KSCT):** Cá nhân hoá dữ liệu bệnh nhân, theo dõi tiến triển cận thị và nhược thị, phân tích sâu hiệu quả thực tế các phương pháp KSCT.
 - **Quản lý bệnh nhân & theo dõi bệnh án điện tử:** Lưu hồ sơ tập trung, gắn nhãn phân loại, tra cứu nhanh lịch sử khám và lịch sử hoá đơn ngay tại trang bệnh nhân, lưu dữ liệu ảnh (local từ gói Ultra) và tải dữ liệu lưu trữ tại máy (từ gói Pro).

@@ -1,5 +1,5 @@
 ---
-url: /bang-gia
+url: /hoi-dap-bang-gia
 title: "Giá phần mềm quản lý phòng khám mắt VisionD: 5 gói công khai"
 description: "Bảng giá VisionD Soft: Free 0đ, Pro ~245.833đ, Pro+ ~412.500đ, Ultra ~745.833đ/tháng (chưa VAT), System. Miễn phí năm đầu gói Ultra (PK) & Pro+ (kính)."
 tu_khoa_chinh: giá phần mềm quản lý phòng khám mắt
@@ -17,7 +17,7 @@ tu_khoa_phu:
 
 > *Ghi chú triển khai: File này bổ sung đoạn Trả lời nhanh và mục Câu hỏi thường gặp (mở rộng từ 4 FAQ hiện có trong `src/content/pricing.ts` nhưng chưa được render trên `/bang-gia`) để gắn cuối trang `/bang-gia` cùng schema `FAQPage`.*
 
-## Tóm tắt nhanh 5 gói VisionD Soft (để đối chiếu trước FAQ)
+## Tóm tắt 5 gói VisionD Soft
 
 | Gói | Giá / ngày (chưa VAT) | Giá tham khảo / tháng | Tính năng | Tài khoản | Phiếu khám / ngày | Hoá đơn / ngày | Tích hợp AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |

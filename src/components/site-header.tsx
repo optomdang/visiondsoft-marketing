@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Eye } from "lucide-react";
 import { ZaloMessageButton } from "@/components/zalo-message-button";
 import { CONTACT_LINKS, ZALO_MESSAGES } from "@/content/contact";
-import { NAP, NAP_ZALO_URL } from "@/content/nap";
 
 const navLinkClass =
   "text-xs font-semibold tracking-wide text-apple-link hover:underline";
@@ -53,11 +52,22 @@ export function SiteFooter() {
     <footer className="mt-auto border-t border-apple-border/50 bg-white py-12 text-[12px] text-apple-secondary">
       <div className="mx-auto max-w-[1024px] space-y-4 px-6">
         <div className="flex flex-wrap gap-4">
-          <Link href="/" className="hover:text-apple-text">
-            Trang chủ
-          </Link>
           <Link href="/bang-gia" className="hover:text-apple-text">
             Bảng giá
+          </Link>
+          <Link href="/chinh-sach-bao-mat" className="hover:text-apple-text">
+            Chính sách quyền riêng tư
+          </Link>
+          <a href="mailto:hello@visiondsoft.com" className="hover:text-apple-text">
+            hello@visiondsoft.com
+          </a>
+        </div>
+        <div className="flex flex-wrap gap-4">
+          <Link href="/gioi-thieu" className="hover:text-apple-text">
+            Giới thiệu
+          </Link>
+          <Link href="/hoi-dap-bang-gia" className="hover:text-apple-text">
+            Hỏi đáp bảng giá
           </Link>
           <Link href="/phan-mem-cua-hang-kinh" className="hover:text-apple-text">
             Phần mềm cửa hàng kính
@@ -71,35 +81,7 @@ export function SiteFooter() {
           <Link href="/cong-cu-mien-phi" className="hover:text-apple-text">
             Công cụ miễn phí
           </Link>
-          <Link href="/chinh-sach-bao-mat" className="hover:text-apple-text">
-            Chính sách quyền riêng tư
-          </Link>
-          <a
-            href="https://nhuocthi.vn"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-apple-text"
-          >
-            D-VisUp
-          </a>
-          <a href="mailto:hello@visiondsoft.com" className="hover:text-apple-text">
-            hello@visiondsoft.com
-          </a>
         </div>
-        <p>
-          Văn phòng: {NAP.addressDisplay}. Zalo/điện thoại:{" "}
-          <a href={`tel:${NAP.phone}`} className="hover:text-apple-text">
-            {NAP.phone}
-          </a>
-          {" · "}
-          <a href={NAP_ZALO_URL} className="hover:text-apple-text" target="_blank" rel="noopener noreferrer">
-            Zalo
-          </a>
-          {" · "}
-          <a href={NAP.youtube} className="hover:text-apple-text" target="_blank" rel="noopener noreferrer">
-            YouTube hướng dẫn
-          </a>
-        </p>
         <p>Bản quyền © {new Date().getFullYear()} VisionD Soft. Bảo lưu mọi quyền.</p>
       </div>
     </footer>

@@ -2,40 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PricingCards } from "@/components/pricing-cards";
 import { PricingComparisonTable } from "@/components/pricing-comparison";
-import { JsonLd } from "@/components/seo/JsonLd";
-import { AnswerSummary } from "@/components/seo/AnswerSummary";
-import { ContentCredit } from "@/components/seo/ContentCredit";
-import { FaqSection } from "@/components/seo/FaqSection";
 import { CONTACT_LINKS } from "@/content/contact";
 import { PLAN_TIERS, PRICING_FEATURE_ROWS } from "@/content/pricing";
-import { pageMetadata } from "@/lib/seo";
-import { loadSeoDoc } from "@/lib/seo-markdown";
-import {
-  breadcrumbJsonLd,
-  softwareApplicationJsonLd,
-} from "@/lib/structured-data";
 
-const pricingSeo = loadSeoDoc("visiondsoft__bang-gia-faq.md");
-
-export const metadata: Metadata = pageMetadata({
-  title: pricingSeo.title,
-  description: pricingSeo.description,
-  path: "/bang-gia",
-  absoluteTitle: true,
-});
+export const metadata: Metadata = {
+  title: "Bảng giá",
+  description:
+    "Bảng giá VisionD Soft: Free, Pro, Pro+, Ultra và System. Giá công khai chưa VAT — phù hợp cửa hàng kính và phòng khám mắt.",
+};
 
 export default function BangGiaPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 md:px-6 md:py-14">
-      <JsonLd
-        data={[
-          softwareApplicationJsonLd(),
-          breadcrumbJsonLd([
-            { name: "Trang chủ", path: "/" },
-            { name: "Bảng giá", path: "/bang-gia" },
-          ]),
-        ]}
-      />
       <div className="max-w-2xl">
         <h1 className="text-3xl font-extrabold tracking-tight text-slate-800 md:text-4xl">
           Bảng báo giá VisionD Soft
@@ -44,11 +22,6 @@ export default function BangGiaPage() {
           Hệ thống tích hợp công nghệ AI, khuyến nghị chuyên gia, dữ liệu nghiên cứu khoa học cập nhật mới nhất.
           Gói <strong>Ultra</strong> được khuyên dùng cho phòng khám chuyên sâu.
         </p>
-        <AnswerSummary className="mt-5 rounded-2xl border border-brand-100 bg-brand-50/40 p-4">
-          <p>
-            <strong>Trả lời nhanh:</strong> {pricingSeo.answerSummary}
-          </p>
-        </AnswerSummary>
       </div>
 
       <div className="mt-10">
@@ -107,14 +80,8 @@ export default function BangGiaPage() {
           <Link href="/" className="btn-outline">
             Về trang chủ
           </Link>
-          <Link href="/chinh-sach-bao-mat" className="btn-outline">
-            Chính sách quyền riêng tư
-          </Link>
         </div>
       </section>
-
-      <FaqSection className="mt-14" items={pricingSeo.faqs} />
-      <ContentCredit reviewer="Chuyên gia VisionD Soft" />
     </div>
   );
 }

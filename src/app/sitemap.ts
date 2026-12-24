@@ -31,5 +31,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: absoluteUrl("/cong-cu-mien-phi"),
       lastModified: new Date("2026-12-21T00:00:00+07:00"),
     },
+    {
+      url: absoluteUrl("/gioi-thieu"),
+      lastModified: new Date("2026-12-24T00:00:00+07:00"),
+    },
+    {
+      url: absoluteUrl("/hoi-dap-bang-gia"),
+      lastModified: new Date("2026-12-24T00:00:00+07:00"),
+    },
   ];
 }
