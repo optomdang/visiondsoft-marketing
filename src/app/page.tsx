@@ -6,21 +6,27 @@ import { LandingFeatureSlider } from "@/components/landing-feature-slider";
 import { TrialSignupForm } from "@/components/trial-signup-form";
 import { ZaloMessageButton } from "@/components/zalo-message-button";
 import { ZALO_MESSAGES } from "@/content/contact";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { pageMetadata } from "@/lib/seo";
+import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site";
+import { softwareApplicationJsonLd } from "@/lib/structured-data";
 import {
   LANDING_HERO,
   LANDING_KSCT,
   LANDING_SPLIT,
 } from "@/content/landing";
 
-export const metadata: Metadata = {
-  title: "VisionD Soft — Phần mềm quản lý cửa hàng kính & phòng khám mắt",
-  description:
-    "Vận hành toàn bộ phòng khám trên một màn hình: hồ sơ bệnh nhân, đặt lịch, kho, tài chính và kiểm soát tiến triển cận thị.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   return (
     <div className="overflow-x-hidden bg-white">
+      <JsonLd data={softwareApplicationJsonLd()} />
       {/* Hero — dashboard */}
       <section className="bg-apple-muted pt-6 pb-0 text-center sm:pt-8">
         <div className="px-4">

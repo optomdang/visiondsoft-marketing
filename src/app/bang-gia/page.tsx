@@ -4,16 +4,29 @@ import { PricingCards } from "@/components/pricing-cards";
 import { PricingComparisonTable } from "@/components/pricing-comparison";
 import { CONTACT_LINKS } from "@/content/contact";
 import { PLAN_TIERS, PRICING_FEATURE_ROWS } from "@/content/pricing";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, softwareApplicationJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Bảng giá",
   description:
     "Bảng giá VisionD Soft: Free, Pro, Pro+, Ultra và System. Giá công khai chưa VAT — phù hợp cửa hàng kính và phòng khám mắt.",
-};
+  path: "/bang-gia",
+});
 
 export default function BangGiaPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 md:px-6 md:py-14">
+      <JsonLd
+        data={[
+          softwareApplicationJsonLd(),
+          breadcrumbJsonLd([
+            { name: "Trang chủ", path: "/" },
+            { name: "Bảng giá", path: "/bang-gia" },
+          ]),
+        ]}
+      />
       <div className="max-w-2xl">
         <h1 className="text-3xl font-extrabold tracking-tight text-slate-800 md:text-4xl">
           Bảng báo giá VisionD Soft
